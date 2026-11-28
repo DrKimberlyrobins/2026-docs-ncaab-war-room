@@ -2,26 +2,26 @@
   "version": 1,
   "summary": {
     "half": {
-      "games": 1103,
-      "mae": {
-        "away": 5.757,
-        "home": 6.378,
-        "total": 8.601,
-        "homeMargin": 8.571
-      },
-      "projectedWinnerCorrect": 753,
-      "winnerEligibleGames": 1072
-    },
-    "full": {
       "games": 1106,
       "mae": {
-        "away": 8.117,
-        "home": 9.056,
-        "total": 13.465,
+        "away": 5.759,
+        "home": 6.381,
+        "total": 8.612,
+        "homeMargin": 8.558
+      },
+      "projectedWinnerCorrect": 755,
+      "winnerEligibleGames": 1075
+    },
+    "full": {
+      "games": 1109,
+      "mae": {
+        "away": 8.129,
+        "home": 9.06,
+        "total": 13.49,
         "homeMargin": 10.425
       },
-      "projectedWinnerCorrect": 847,
-      "winnerEligibleGames": 1104
+      "projectedWinnerCorrect": 849,
+      "winnerEligibleGames": 1107
     }
   },
   "dates": {
@@ -131831,23 +131831,519 @@
     },
     "2026-11-28": {
       "receipts": 63,
-      "finals": 0,
+      "finals": 3,
       "excludedReceipts": 0,
-      "forecastErrors": {},
+      "forecastErrors": {
+        "401918961": {
+          "resultFetchedAt": "2026-11-28T19:55:05.961230+00:00",
+          "half": {
+            "away": 7.525,
+            "home": 8.06,
+            "total": 15.585,
+            "homeMargin": 0.535
+          },
+          "full": {
+            "away": 3.62,
+            "home": 15.855,
+            "total": 19.475,
+            "homeMargin": 12.235
+          }
+        },
+        "401920775": {
+          "resultFetchedAt": "2026-11-28T19:55:09.438670+00:00",
+          "half": {
+            "away": -1.432,
+            "home": 6.836,
+            "total": 5.405,
+            "homeMargin": 8.268
+          },
+          "full": {
+            "away": -13.084,
+            "home": -5.53,
+            "total": -18.614,
+            "homeMargin": 7.554
+          }
+        },
+        "401920890": {
+          "resultFetchedAt": "2026-11-28T19:55:10.143675+00:00",
+          "half": {
+            "away": 10.14,
+            "home": 7.472,
+            "total": 17.612,
+            "homeMargin": -2.668
+          },
+          "full": {
+            "away": 20.751,
+            "home": 9.851,
+            "total": 30.602,
+            "homeMargin": -10.9
+          }
+        }
+      },
       "scheduleChecks": {},
       "scores": {
         "half": {
-          "games": 0,
-          "mae": {},
-          "projectedWinnerCorrect": 0,
-          "winnerEligibleGames": 0
+          "games": 3,
+          "mae": {
+            "away": 6.366,
+            "home": 7.456,
+            "total": 12.867,
+            "homeMargin": 3.823
+          },
+          "projectedWinnerCorrect": 2,
+          "winnerEligibleGames": 3
         },
         "full": {
-          "games": 0,
-          "mae": {},
-          "projectedWinnerCorrect": 0,
-          "winnerEligibleGames": 0
+          "games": 3,
+          "mae": {
+            "away": 12.485,
+            "home": 10.412,
+            "total": 22.897,
+            "homeMargin": 10.23
+          },
+          "projectedWinnerCorrect": 2,
+          "winnerEligibleGames": 3
         }
+      },
+      "marketResults": {
+        "401918961": [
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": 20.5,
+            "price": -103,
+            "outcomeId": "4435087741",
+            "offerId": "2723054992",
+            "teamId": "2210",
+            "side": null,
+            "pointDifference": 8.734999999999985,
+            "breakEven": 0.5073891625615764,
+            "probability": 0.6672845227062094,
+            "expectedValue": 0.3151335738772864,
+            "qualified": true,
+            "quoteFetchedAt": "2026-11-28T02:35:39.404482+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 152.5,
+            "price": -130,
+            "outcomeId": "4435087743",
+            "offerId": "2723054993",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 3.9749999999999943,
+            "breakEven": 0.5652173913043478,
+            "probability": 0.5597775718257646,
+            "expectedValue": -0.0096242960005702,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.404482+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 152.5,
+            "price": 108,
+            "outcomeId": "4435087742",
+            "offerId": "2723054993",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -3.9749999999999943,
+            "breakEven": 0.4807692307692308,
+            "probability": 0.4402224281742354,
+            "expectedValue": -0.08433734939759036,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.404482+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": -20.5,
+            "price": -120,
+            "outcomeId": "4435087740",
+            "offerId": "2723054992",
+            "teamId": "152",
+            "side": null,
+            "pointDifference": -8.734999999999985,
+            "breakEven": 0.5454545454545454,
+            "probability": 0.33271547729379053,
+            "expectedValue": -0.39002162496138393,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.404482+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": 21.5,
+            "price": -136,
+            "outcomeId": "4435342503",
+            "offerId": "2723155080",
+            "teamId": "2210",
+            "side": null,
+            "pointDifference": 9.734999999999985,
+            "breakEven": 0.576271186440678,
+            "probability": 0.6904977375565611,
+            "expectedValue": 0.19821666223050305,
+            "qualified": true,
+            "quoteFetchedAt": "2026-11-28T11:37:06.330588+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 149.5,
+            "price": -113,
+            "outcomeId": "4435342514",
+            "offerId": "2723155086",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -0.9749999999999943,
+            "breakEven": 0.5305164319248826,
+            "probability": 0.5104072398190045,
+            "expectedValue": -0.03790493733231888,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:06.330588+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 149.5,
+            "price": -108,
+            "outcomeId": "4435342515",
+            "offerId": "2723155086",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 0.9749999999999943,
+            "breakEven": 0.5192307692307693,
+            "probability": 0.48959276018099546,
+            "expectedValue": -0.05708061002178655,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:06.330588+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": -21.5,
+            "price": 110,
+            "outcomeId": "4435342502",
+            "offerId": "2723155080",
+            "teamId": "152",
+            "side": null,
+            "pointDifference": -9.734999999999985,
+            "breakEven": 0.47619047619047616,
+            "probability": 0.3095022624434389,
+            "expectedValue": -0.35004524886877825,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:06.330588+00:00",
+            "score": {
+              "away": 68.38,
+              "home": 80.14500000000001
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "WIN"
+          }
+        ],
+        "401920775": [
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": 1.5,
+            "price": 110,
+            "outcomeId": "4435205952",
+            "offerId": "2723066084",
+            "teamId": "261",
+            "side": null,
+            "pointDifference": 4.054299999999998,
+            "breakEven": 0.47619047619047616,
+            "probability": 0.5221719457013575,
+            "expectedValue": 0.09656108597285072,
+            "qualified": true,
+            "quoteFetchedAt": "2026-11-28T11:37:07.232083+00:00",
+            "score": {
+              "away": 71.08430000000001,
+              "home": 68.53000000000002
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 142.5,
+            "price": -108,
+            "outcomeId": "4435194128",
+            "offerId": "2723069081",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 2.8856999999999857,
+            "breakEven": 0.5192307692307693,
+            "probability": 0.5411764705882353,
+            "expectedValue": 0.04226579520697167,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:07.232083+00:00",
+            "score": {
+              "away": 71.08430000000001,
+              "home": 68.53000000000002
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 142.5,
+            "price": -113,
+            "outcomeId": "4435194127",
+            "offerId": "2723069081",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -2.8856999999999857,
+            "breakEven": 0.5305164319248826,
+            "probability": 0.4588235294117647,
+            "expectedValue": -0.13513794898490367,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:07.232083+00:00",
+            "score": {
+              "away": 71.08430000000001,
+              "home": 68.53000000000002
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": -1.5,
+            "price": -134,
+            "outcomeId": "4435205953",
+            "offerId": "2723066084",
+            "teamId": "2142",
+            "side": null,
+            "pointDifference": -4.054299999999998,
+            "breakEven": 0.5726495726495726,
+            "probability": 0.47782805429864256,
+            "expectedValue": -0.16558384547848984,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:07.232083+00:00",
+            "score": {
+              "away": 71.08430000000001,
+              "home": 68.53000000000002
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "WIN"
+          }
+        ],
+        "401920890": [
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 156.5,
+            "price": -108,
+            "outcomeId": "4435059685",
+            "offerId": "2723084473",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 6.102000000000004,
+            "breakEven": 0.5192307692307693,
+            "probability": 0.6061167747914736,
+            "expectedValue": 0.16733601070950457,
+            "qualified": true,
+            "quoteFetchedAt": "2026-11-28T02:35:39.207503+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": -17.5,
+            "price": -108,
+            "outcomeId": "4435099951",
+            "offerId": "2723041113",
+            "teamId": "2550",
+            "side": null,
+            "pointDifference": -3.5999999999999943,
+            "breakEven": 0.5192307692307693,
+            "probability": 0.494902687673772,
+            "expectedValue": -0.04685408299866141,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.207503+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": 17.5,
+            "price": -113,
+            "outcomeId": "4435099952",
+            "offerId": "2723041113",
+            "teamId": "2561",
+            "side": null,
+            "pointDifference": 3.5999999999999943,
+            "breakEven": 0.5305164319248826,
+            "probability": 0.505097312326228,
+            "expectedValue": -0.04791391570365868,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.207503+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 156.5,
+            "price": -113,
+            "outcomeId": "4435059683",
+            "offerId": "2723084473",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -6.102000000000004,
+            "breakEven": 0.5305164319248826,
+            "probability": 0.3938832252085264,
+            "expectedValue": -0.25754754894322013,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T02:35:39.207503+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1079,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T02:36:07.189639+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 156.5,
+            "price": -110,
+            "outcomeId": "4435059685",
+            "offerId": "2723084473",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 6.102000000000004,
+            "breakEven": 0.5238095238095238,
+            "probability": 0.6135746606334842,
+            "expectedValue": 0.1713698066639242,
+            "qualified": true,
+            "quoteFetchedAt": "2026-11-28T11:37:06.144263+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 156.5,
+            "price": -110,
+            "outcomeId": "4435059683",
+            "offerId": "2723084473",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -6.102000000000004,
+            "breakEven": 0.5238095238095238,
+            "probability": 0.38642533936651585,
+            "expectedValue": -0.26227889757301526,
+            "qualified": false,
+            "quoteFetchedAt": "2026-11-28T11:37:06.144263+00:00",
+            "score": {
+              "away": 68.249,
+              "home": 82.149
+            },
+            "sampleSize": 1105,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-11-28T11:37:36.946387+00:00",
+            "result": "WIN"
+          }
+        ]
       }
     },
     "2026-11-29": {
@@ -132165,6 +132661,16 @@
       "LOSS": 13,
       "PUSH": 0,
       "brier": 0.24493832869490367
+    },
+    "2026-11-28": {
+      "quotedGames": 3,
+      "marketOutcomes": 12,
+      "estimates": 12,
+      "netUnits": -3.0,
+      "WIN": 0,
+      "LOSS": 3,
+      "PUSH": 0,
+      "brier": 0.3090180585220257
     }
   }
 }
