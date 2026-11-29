@@ -244,7 +244,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 10.5,
+        "price": -118,
+        "outcomeId": "4436639915",
+        "offerId": "2723595714",
+        "teamId": "2514",
+        "side": null,
+        "pointDifference": 5.35860000000001,
+        "breakEven": 0.5412844036697247,
+        "probability": 0.571917808219178,
+        "expectedValue": 0.05659391687949851,
+        "qualified": true,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "score": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        },
+        "sampleSize": 1168,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-29T09:20:22.358981+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 140.5,
+        "price": -110,
+        "outcomeId": "4436665771",
+        "offerId": "2723581028",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 3.0616000000000554,
+        "breakEven": 0.5238095238095238,
+        "probability": 0.5428082191780822,
+        "expectedValue": 0.036270236612702275,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "score": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        },
+        "sampleSize": 1168,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-29T09:20:22.358981+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 140.5,
+        "price": -110,
+        "outcomeId": "4436665770",
+        "offerId": "2723581028",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -3.0616000000000554,
+        "breakEven": 0.5238095238095238,
+        "probability": 0.4571917808219178,
+        "expectedValue": -0.12717932752179334,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "score": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        },
+        "sampleSize": 1168,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-29T09:20:22.358981+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -10.5,
+        "price": -104,
+        "outcomeId": "4436639914",
+        "offerId": "2723595714",
+        "teamId": "43",
+        "side": null,
+        "pointDifference": -5.35860000000001,
+        "breakEven": 0.5098039215686274,
+        "probability": 0.4280821917808219,
+        "expectedValue": -0.1603003161222339,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "score": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        },
+        "sampleSize": 1168,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-29T09:20:22.358981+00:00"
+      }
+    ]
   },
   "reportEvidence": {
     "articles": [
@@ -1549,7 +1642,141 @@
           "away": 66.14849999999998,
           "home": 71.28989999999997
         }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26NOV29QUINYALE-120",
+        "eventTicker": "KXNCAAMBTOTAL-26NOV29QUINYALE",
+        "period": "full",
+        "kind": "total",
+        "answer": "yes",
+        "line": 119.5,
+        "teamSide": null,
+        "label": "Over 119.5 points",
+        "ask": 0.98,
+        "askSize": 8.0,
+        "fee": 0.0014,
+        "breakEven": 0.9814,
+        "quoteFetchedAt": "2026-11-29T09:20:36.597500+00:00",
+        "rules": "If over 119.5 total points are scored in the Quinnipiac vs Yale men's college basketball game originally scheduled for Nov 29, 2026, then the market resolves to Yes.",
+        "prediction": 137.43839999999994,
+        "pointDifference": 17.938399999999945,
+        "probability": 0.8818493150684932,
+        "sampleSize": 1168,
+        "expectedValue": -0.10143742096138869,
+        "projectedScore": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26NOV29QUINYALE-120",
+        "eventTicker": "KXNCAAMBTOTAL-26NOV29QUINYALE",
+        "period": "full",
+        "kind": "total",
+        "answer": "no",
+        "line": 119.5,
+        "teamSide": null,
+        "label": "Over 119.5 points",
+        "ask": 0.15,
+        "askSize": 8.0,
+        "fee": 0.009,
+        "breakEven": 0.159,
+        "quoteFetchedAt": "2026-11-29T09:20:36.597500+00:00",
+        "rules": "If over 119.5 total points are scored in the Quinnipiac vs Yale men's college basketball game originally scheduled for Nov 29, 2026, then the market resolves to Yes.",
+        "prediction": 137.43839999999994,
+        "pointDifference": -17.938399999999945,
+        "probability": 0.11815068493150685,
+        "sampleSize": 1168,
+        "expectedValue": -0.25691393124838463,
+        "projectedScore": {
+          "away": 66.14849999999998,
+          "home": 71.28989999999997
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "moneyline": {
+        "id": "2723483442",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4436463921",
+            "price": -625,
+            "changedAt": "2026-11-29T07:53:24Z",
+            "teamId": "43"
+          },
+          {
+            "id": "4436463922",
+            "price": 410,
+            "changedAt": "2026-11-29T07:53:24Z",
+            "teamId": "2514"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "quoteSavedAt": "2026-11-29T09:20:22.358981+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029019201.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2723581028",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4436665770",
+            "price": -110,
+            "changedAt": "2026-11-29T07:53:27Z",
+            "side": "over",
+            "line": 140.5
+          },
+          {
+            "id": "4436665771",
+            "price": -110,
+            "changedAt": "2026-11-29T07:53:27Z",
+            "side": "under",
+            "line": 140.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "quoteSavedAt": "2026-11-29T09:20:22.358981+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029019201.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2723595714",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4436639914",
+            "price": -104,
+            "changedAt": "2026-11-29T07:53:27Z",
+            "teamId": "43",
+            "line": -10.5
+          },
+          {
+            "id": "4436639915",
+            "price": -118,
+            "changedAt": "2026-11-29T07:53:27Z",
+            "teamId": "2514",
+            "line": 10.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-29T09:19:53.834205+00:00",
+        "quoteSavedAt": "2026-11-29T09:20:22.358981+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029019201.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }
