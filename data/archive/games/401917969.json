@@ -220,7 +220,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 5.5,
+        "price": -117,
+        "outcomeId": "4438760963",
+        "offerId": "2724279922",
+        "teamId": "2000",
+        "side": null,
+        "pointDifference": 1.4373999999999825,
+        "breakEven": 0.5391705069124424,
+        "probability": 0.6427392739273927,
+        "expectedValue": 0.1920890807029421,
+        "qualified": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "score": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 152.5,
+        "price": -113,
+        "outcomeId": "4438760961",
+        "offerId": "2724279921",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": 1.0130000000000337,
+        "breakEven": 0.5305164319248826,
+        "probability": 0.5651815181518152,
+        "expectedValue": 0.06534215368439503,
+        "qualified": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "score": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 152.5,
+        "price": -108,
+        "outcomeId": "4438760962",
+        "offerId": "2724279921",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": -1.0130000000000337,
+        "breakEven": 0.5192307692307693,
+        "probability": 0.43481848184818483,
+        "expectedValue": -0.16257181273682927,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "score": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -5.5,
+        "price": -105,
+        "outcomeId": "4438760964",
+        "offerId": "2724279922",
+        "teamId": "2492",
+        "side": null,
+        "pointDifference": -1.4373999999999825,
+        "breakEven": 0.5121951219512195,
+        "probability": 0.3572607260726073,
+        "expectedValue": -0.30249096338205245,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "score": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      }
+    ]
   },
   "kalshiEvidence": {
     "version": "empirical-score-residuals-v1",
@@ -1399,6 +1492,56 @@
           "away": 78.78780000000003,
           "home": 74.72520000000002
         }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26DEC01PEPPAC-175",
+        "eventTicker": "KXNCAAMBTOTAL-26DEC01PEPPAC",
+        "period": "full",
+        "kind": "total",
+        "answer": "no",
+        "line": 174.5,
+        "teamSide": null,
+        "label": "Over 174.5 points",
+        "ask": 0.98,
+        "askSize": 1.0,
+        "fee": 0.0014,
+        "breakEven": 0.9814,
+        "quoteFetchedAt": "2026-11-30T23:18:29.626642+00:00",
+        "rules": "If over 174.5 total points are scored in the Pepperdine vs Abilene Christian men's college basketball game originally scheduled for Dec 1, 2026, then the market resolves to Yes.",
+        "prediction": 153.51300000000003,
+        "pointDifference": 20.986999999999966,
+        "probability": 0.8679867986798679,
+        "sampleSize": 1212,
+        "expectedValue": -0.11556266692493591,
+        "projectedScore": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26DEC01PEPPAC-175",
+        "eventTicker": "KXNCAAMBTOTAL-26DEC01PEPPAC",
+        "period": "full",
+        "kind": "total",
+        "answer": "yes",
+        "line": 174.5,
+        "teamSide": null,
+        "label": "Over 174.5 points",
+        "ask": 0.23,
+        "askSize": 202.0,
+        "fee": 0.0124,
+        "breakEven": 0.2424,
+        "quoteFetchedAt": "2026-11-30T23:18:29.626642+00:00",
+        "rules": "If over 174.5 total points are scored in the Pepperdine vs Abilene Christian men's college basketball game originally scheduled for Dec 1, 2026, then the market resolves to Yes.",
+        "prediction": 153.51300000000003,
+        "pointDifference": -20.986999999999966,
+        "probability": 0.132013201320132,
+        "sampleSize": 1212,
+        "expectedValue": -0.45539108366282177,
+        "projectedScore": {
+          "away": 78.78780000000003,
+          "home": 74.72520000000002
+        }
       }
     ]
   },
@@ -1427,5 +1570,89 @@
         "savedAt": "2026-11-30T22:40:54.248938+00:00"
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "moneyline": {
+        "id": "2724236319",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4438772427",
+            "price": 188,
+            "changedAt": "2026-11-30T22:14:24Z",
+            "teamId": "2000"
+          },
+          {
+            "id": "4438772428",
+            "price": -245,
+            "changedAt": "2026-11-30T22:14:24Z",
+            "teamId": "2492"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028724362.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2724279921",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4438760961",
+            "price": -113,
+            "changedAt": "2026-11-30T22:14:26Z",
+            "side": "over",
+            "line": 152.5
+          },
+          {
+            "id": "4438760962",
+            "price": -108,
+            "changedAt": "2026-11-30T22:14:26Z",
+            "side": "under",
+            "line": 152.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028724362.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2724279922",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4438760963",
+            "price": -117,
+            "changedAt": "2026-11-30T22:14:24Z",
+            "teamId": "2000",
+            "line": 5.5
+          },
+          {
+            "id": "4438760964",
+            "price": -105,
+            "changedAt": "2026-11-30T22:14:24Z",
+            "teamId": "2492",
+            "line": -5.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.858469+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028724362.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }

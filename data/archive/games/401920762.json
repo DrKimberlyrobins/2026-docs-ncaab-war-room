@@ -232,7 +232,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -7.5,
+        "price": -104,
+        "outcomeId": "4438819731",
+        "offerId": "2724280198",
+        "teamId": "98",
+        "side": null,
+        "pointDifference": -1.2539999999999907,
+        "breakEven": 0.5098039215686274,
+        "probability": 0.5618811881188119,
+        "expectedValue": 0.10215156130997721,
+        "qualified": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "score": {
+          "away": 71.8984,
+          "home": 78.1444
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 153.5,
+        "price": -108,
+        "outcomeId": "4438799396",
+        "offerId": "2724233728",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 3.4572000000000003,
+        "breakEven": 0.5192307692307693,
+        "probability": 0.5429042904290429,
+        "expectedValue": 0.04559344823371215,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "score": {
+          "away": 71.8984,
+          "home": 78.1444
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 153.5,
+        "price": -113,
+        "outcomeId": "4438799395",
+        "offerId": "2724233728",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -3.4572000000000003,
+        "breakEven": 0.5305164319248826,
+        "probability": 0.4570957095709571,
+        "expectedValue": -0.13839481293262065,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "score": {
+          "away": 71.8984,
+          "home": 78.1444
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 7.5,
+        "price": -118,
+        "outcomeId": "4438819732",
+        "offerId": "2724280198",
+        "teamId": "2057",
+        "side": null,
+        "pointDifference": 1.2539999999999907,
+        "breakEven": 0.5412844036697247,
+        "probability": 0.4381188118811881,
+        "expectedValue": -0.1905940594059406,
+        "qualified": false,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "score": {
+          "away": 71.8984,
+          "home": 78.1444
+        },
+        "sampleSize": 1212,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-11-30T23:18:18.914109+00:00"
+      }
+    ]
   },
   "kalshiEvidence": {
     "version": "empirical-score-residuals-v1",
@@ -1436,7 +1529,144 @@
           "away": 71.8984,
           "home": 78.1444
         }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC01BELWKU-BEL14",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC01BELWKU",
+        "period": "full",
+        "kind": "spread",
+        "answer": "no",
+        "line": 13.5,
+        "teamSide": "away",
+        "label": "Belmont wins by over 13.5 points",
+        "ask": 0.99,
+        "askSize": 32.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-11-30T23:18:29.661204+00:00",
+        "rules": "If Belmont wins by more than 13.5 points in the Belmont vs Western Kentucky men's college basketball game originally scheduled for Dec 1, 2026, then the market resolves to Yes.",
+        "prediction": -6.246000000000009,
+        "pointDifference": 19.74600000000001,
+        "probability": 0.9694719471947195,
+        "sampleSize": 1212,
+        "expectedValue": -0.021427326945877165,
+        "projectedScore": {
+          "away": 71.8984,
+          "home": 78.1444
+        }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC01BELWKU-WKU30",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC01BELWKU",
+        "period": "full",
+        "kind": "spread",
+        "answer": "no",
+        "line": 29.5,
+        "teamSide": "home",
+        "label": "Western Kentucky wins by over 29.5 points",
+        "ask": 0.99,
+        "askSize": 62.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-11-30T23:18:29.661204+00:00",
+        "rules": "If Western Kentucky wins by more than 29.5 points in the Belmont vs Western Kentucky men's college basketball game originally scheduled for Dec 1, 2026, then the market resolves to Yes.",
+        "prediction": 6.246000000000009,
+        "pointDifference": 23.25399999999999,
+        "probability": 0.9323432343234324,
+        "sampleSize": 1212,
+        "expectedValue": -0.058904578254332964,
+        "projectedScore": {
+          "away": 71.8984,
+          "home": 78.1444
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "moneyline": {
+        "id": "2724232810",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4438735440",
+            "price": -335,
+            "changedAt": "2026-11-30T22:13:28Z",
+            "teamId": "98"
+          },
+          {
+            "id": "4438735441",
+            "price": 250,
+            "changedAt": "2026-11-30T22:13:28Z",
+            "teamId": "2057"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885882.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2724233728",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4438799395",
+            "price": -113,
+            "changedAt": "2026-11-30T22:13:31Z",
+            "side": "over",
+            "line": 153.5
+          },
+          {
+            "id": "4438799396",
+            "price": -108,
+            "changedAt": "2026-11-30T22:13:31Z",
+            "side": "under",
+            "line": 153.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885882.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2724280198",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4438819731",
+            "price": -104,
+            "changedAt": "2026-11-30T22:13:30Z",
+            "teamId": "98",
+            "line": -7.5
+          },
+          {
+            "id": "4438819732",
+            "price": -118,
+            "changedAt": "2026-11-30T22:13:30Z",
+            "teamId": "2057",
+            "line": 7.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-11-30T23:17:49.644081+00:00",
+        "quoteSavedAt": "2026-11-30T23:18:18.914109+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885882.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
+  },
+  "reportEvidence": {
+    "articles": []
   }
 }
