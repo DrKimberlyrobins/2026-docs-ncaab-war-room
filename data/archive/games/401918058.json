@@ -220,7 +220,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 1.5,
+        "price": -130,
+        "outcomeId": "4440394525",
+        "offerId": "2724738059",
+        "teamId": "25",
+        "side": null,
+        "pointDifference": 6.484200000000001,
+        "breakEven": 0.5652173913043478,
+        "probability": 0.6122448979591837,
+        "expectedValue": 0.08320251177394035,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "score": {
+          "away": 71.2485,
+          "home": 66.2643
+        },
+        "sampleSize": 1274,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-02T11:15:04.688009+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 141.5,
+        "price": -114,
+        "outcomeId": "4440389111",
+        "offerId": "2724746744",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 3.987199999999973,
+        "breakEven": 0.5327102803738317,
+        "probability": 0.5565149136577708,
+        "expectedValue": 0.04468589055055229,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "score": {
+          "away": 71.2485,
+          "home": 66.2643
+        },
+        "sampleSize": 1274,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-02T11:15:04.688009+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 141.5,
+        "price": -108,
+        "outcomeId": "4440389110",
+        "offerId": "2724746744",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -3.987199999999973,
+        "breakEven": 0.5192307692307693,
+        "probability": 0.4434850863422292,
+        "expectedValue": -0.14588057445200311,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "score": {
+          "away": 71.2485,
+          "home": 66.2643
+        },
+        "sampleSize": 1274,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-02T11:15:04.688009+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -1.5,
+        "price": 107,
+        "outcomeId": "4440394524",
+        "offerId": "2724738059",
+        "teamId": "254",
+        "side": null,
+        "pointDifference": -6.484200000000001,
+        "breakEven": 0.4830917874396135,
+        "probability": 0.3877551020408163,
+        "expectedValue": -0.19734693877551018,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "score": {
+          "away": 71.2485,
+          "home": 66.2643
+        },
+        "sampleSize": 1274,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-02T11:15:04.688009+00:00"
+      }
+    ]
   },
   "kalshiEvidence": {
     "version": "empirical-score-residuals-v1",
@@ -3249,7 +3342,169 @@
           "away": 35.37135708458566,
           "home": 29.43844315923738
         }
+      },
+      {
+        "ticker": "KXNCAAMB1HTOTAL-26DEC02CALUTAH-84",
+        "eventTicker": "KXNCAAMB1HTOTAL-26DEC02CALUTAH",
+        "period": "half",
+        "kind": "total",
+        "answer": "no",
+        "line": 83.5,
+        "teamSide": null,
+        "label": "Over 83.5 points",
+        "ask": 0.99,
+        "askSize": 50.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-12-02T11:15:19.832063+00:00",
+        "rules": "If over 83.5 total points are scored in the 1st half of the California vs Utah men's college basketball game originally scheduled for Dec 2, 2026, then the market resolves to Yes.",
+        "prediction": 64.80980024382305,
+        "pointDifference": 18.690199756176952,
+        "probability": 0.9488591660110149,
+        "sampleSize": 1271,
+        "expectedValue": -0.0422336065297114,
+        "projectedScore": {
+          "away": 35.37135708458566,
+          "home": 29.43844315923738
+        }
+      },
+      {
+        "ticker": "KXNCAAMB1HSPREAD-26DEC02CALUTAH-UTAH12",
+        "eventTicker": "KXNCAAMB1HSPREAD-26DEC02CALUTAH",
+        "period": "half",
+        "kind": "spread",
+        "answer": "no",
+        "line": 11.5,
+        "teamSide": "home",
+        "label": "Utah wins by over 11.5 points",
+        "ask": 0.99,
+        "askSize": 9.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-12-02T11:15:19.829025+00:00",
+        "rules": "If Utah wins the 1st half by more than 11.5 points in the California vs Utah men's college basketball game originally scheduled for Dec 2, 2026, then the market resolves to Yes.",
+        "prediction": -5.932913925348281,
+        "pointDifference": 17.43291392534828,
+        "probability": 0.9315499606608969,
+        "sampleSize": 1271,
+        "expectedValue": -0.059705298616234095,
+        "projectedScore": {
+          "away": 35.37135708458566,
+          "home": 29.43844315923738
+        }
+      },
+      {
+        "ticker": "KXNCAAMB1HTOTAL-26DEC02CALUTAH-80",
+        "eventTicker": "KXNCAAMB1HTOTAL-26DEC02CALUTAH",
+        "period": "half",
+        "kind": "total",
+        "answer": "no",
+        "line": 79.5,
+        "teamSide": null,
+        "label": "Over 79.5 points",
+        "ask": 0.99,
+        "askSize": 40.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-12-02T11:15:19.832063+00:00",
+        "rules": "If over 79.5 total points are scored in the 1st half of the California vs Utah men's college basketball game originally scheduled for Dec 2, 2026, then the market resolves to Yes.",
+        "prediction": 64.80980024382305,
+        "pointDifference": 14.690199756176952,
+        "probability": 0.8961447678992919,
+        "sampleSize": 1271,
+        "expectedValue": -0.09544285061139411,
+        "projectedScore": {
+          "away": 35.37135708458566,
+          "home": 29.43844315923738
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "moneyline": {
+        "id": "2724738058",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4440394522",
+            "price": -113,
+            "changedAt": "2026-12-02T03:28:40Z",
+            "teamId": "254"
+          },
+          {
+            "id": "4440394523",
+            "price": -114,
+            "changedAt": "2026-12-02T03:28:40Z",
+            "teamId": "25"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "quoteSavedAt": "2026-12-02T11:15:04.688009+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028673905.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2724738059",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4440394524",
+            "price": 107,
+            "changedAt": "2026-12-02T03:28:40Z",
+            "teamId": "254",
+            "line": -1.5
+          },
+          {
+            "id": "4440394525",
+            "price": -130,
+            "changedAt": "2026-12-02T03:28:40Z",
+            "teamId": "25",
+            "line": 1.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "quoteSavedAt": "2026-12-02T11:15:04.688009+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028673905.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2724746744",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4440389110",
+            "price": -108,
+            "changedAt": "2026-12-02T02:05:23Z",
+            "side": "over",
+            "line": 141.5
+          },
+          {
+            "id": "4440389111",
+            "price": -114,
+            "changedAt": "2026-12-02T02:05:23Z",
+            "side": "under",
+            "line": 141.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-02T11:14:35.669728+00:00",
+        "quoteSavedAt": "2026-12-02T11:15:04.688009+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028673905.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
+  },
+  "reportEvidence": {
+    "articles": []
   }
 }
