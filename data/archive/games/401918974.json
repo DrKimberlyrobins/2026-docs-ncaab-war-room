@@ -232,7 +232,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 20.5,
+        "price": -139,
+        "outcomeId": "4448257997",
+        "offerId": "2727263480",
+        "teamId": "2636",
+        "side": null,
+        "pointDifference": 7.047999999999988,
+        "breakEven": 0.5815899581589958,
+        "probability": 0.6365409622886866,
+        "expectedValue": 0.09448410062587123,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "score": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 157.5,
+        "price": -114,
+        "outcomeId": "4448246221",
+        "offerId": "2727266360",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": 1.5168000000000461,
+        "breakEven": 0.5327102803738317,
+        "probability": 0.5767230169050716,
+        "expectedValue": 0.08262040015513433,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "score": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 157.5,
+        "price": -107,
+        "outcomeId": "4448246222",
+        "offerId": "2727266360",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": -1.5168000000000461,
+        "breakEven": 0.5169082125603864,
+        "probability": 0.4232769830949285,
+        "expectedValue": -0.18113705139579248,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "score": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -20.5,
+        "price": 114,
+        "outcomeId": "4448257996",
+        "offerId": "2727263480",
+        "teamId": "2567",
+        "side": null,
+        "pointDifference": -7.047999999999988,
+        "breakEven": 0.4672897196261682,
+        "probability": 0.3634590377113134,
+        "expectedValue": -0.22219765929778934,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "score": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      }
+    ]
   },
   "reportEvidence": {
     "articles": [
@@ -1562,7 +1655,141 @@
           "away": 72.78240000000001,
           "home": 86.23440000000002
         }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC08UTSASMU-UTSA4",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC08UTSASMU",
+        "period": "full",
+        "kind": "spread",
+        "answer": "no",
+        "line": 3.5,
+        "teamSide": "away",
+        "label": "UTSA wins by over 3.5 points",
+        "ask": 0.99,
+        "askSize": 1998.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-12-08T03:45:18.140089+00:00",
+        "rules": "If UTSA wins by more than 3.5 points in the UTSA vs SMU men's college basketball game originally scheduled for Dec 8, 2026, then the market resolves to Yes.",
+        "prediction": -13.452000000000012,
+        "pointDifference": 16.952000000000012,
+        "probability": 0.9532163742690059,
+        "sampleSize": 1539,
+        "expectedValue": -0.03783549584232782,
+        "projectedScore": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC08UTSASMU-UTSA4",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC08UTSASMU",
+        "period": "full",
+        "kind": "spread",
+        "answer": "yes",
+        "line": 3.5,
+        "teamSide": "away",
+        "label": "UTSA wins by over 3.5 points",
+        "ask": 0.05,
+        "askSize": 200.0,
+        "fee": 0.0034,
+        "breakEven": 0.0534,
+        "quoteFetchedAt": "2026-12-08T03:45:18.140089+00:00",
+        "rules": "If UTSA wins by more than 3.5 points in the UTSA vs SMU men's college basketball game originally scheduled for Dec 8, 2026, then the market resolves to Yes.",
+        "prediction": -13.452000000000012,
+        "pointDifference": -16.952000000000012,
+        "probability": 0.04678362573099415,
+        "sampleSize": 1539,
+        "expectedValue": -0.12390213986902347,
+        "projectedScore": {
+          "away": 72.78240000000001,
+          "home": 86.23440000000002
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "spread": {
+        "id": "2727263480",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4448257996",
+            "price": 114,
+            "changedAt": "2026-12-08T02:03:07Z",
+            "teamId": "2567",
+            "line": -20.5
+          },
+          {
+            "id": "4448257997",
+            "price": -139,
+            "changedAt": "2026-12-08T02:03:07Z",
+            "teamId": "2636",
+            "line": 20.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029081574.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "moneyline": {
+        "id": "2727266359",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4448246219",
+            "price": -3335,
+            "changedAt": "2026-12-08T02:03:07Z",
+            "teamId": "2567"
+          },
+          {
+            "id": "4448246220",
+            "price": 1150,
+            "changedAt": "2026-12-08T02:03:07Z",
+            "teamId": "2636"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029081574.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2727266360",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4448246221",
+            "price": -114,
+            "changedAt": "2026-12-07T22:23:18Z",
+            "side": "over",
+            "line": 157.5
+          },
+          {
+            "id": "4448246222",
+            "price": -107,
+            "changedAt": "2026-12-07T22:23:18Z",
+            "side": "under",
+            "line": 157.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.264330+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029081574.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }

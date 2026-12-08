@@ -220,7 +220,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 140.5,
+        "price": -112,
+        "outcomeId": "4448246146",
+        "offerId": "2727266333",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 5.706399999999974,
+        "breakEven": 0.5283018867924528,
+        "probability": 0.6007802340702211,
+        "expectedValue": 0.13719115734720416,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "score": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 1.5,
+        "price": 102,
+        "outcomeId": "4448246148",
+        "offerId": "2727266334",
+        "teamId": "2509",
+        "side": null,
+        "pointDifference": 2.8984000000000094,
+        "breakEven": 0.49504950495049505,
+        "probability": 0.49219765929778936,
+        "expectedValue": -0.0057607282184654746,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "score": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -1.5,
+        "price": -124,
+        "outcomeId": "4448246147",
+        "offerId": "2727266334",
+        "teamId": "275",
+        "side": null,
+        "pointDifference": -2.8984000000000094,
+        "breakEven": 0.5535714285714286,
+        "probability": 0.5078023407022106,
+        "expectedValue": -0.0826796426024582,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "score": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 140.5,
+        "price": -109,
+        "outcomeId": "4448246145",
+        "offerId": "2727266333",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -5.706399999999974,
+        "breakEven": 0.5215311004784688,
+        "probability": 0.3992197659297789,
+        "expectedValue": -0.2345235680795981,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "score": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        },
+        "sampleSize": 1538,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-08T03:44:59.964118+00:00"
+      }
+    ]
   },
   "reportEvidence": {
     "articles": [
@@ -4336,7 +4429,141 @@
           "away": 68.09600000000002,
           "home": 66.69760000000001
         }
+      },
+      {
+        "ticker": "KXNCAAMBTEAMTOTAL-26DEC08PURWIS-WIS80",
+        "eventTicker": "KXNCAAMBTEAMTOTAL-26DEC08PURWIS",
+        "period": "full",
+        "kind": "teamTotal",
+        "answer": "no",
+        "line": 79.5,
+        "teamSide": "home",
+        "label": "Wisconsin over 79.5 points",
+        "ask": 0.9,
+        "askSize": 757.0,
+        "fee": 0.0063,
+        "breakEven": 0.9063,
+        "quoteFetchedAt": "2026-12-08T03:45:18.046522+00:00",
+        "rules": "If Wisconsin scores more than 79.5 points in the Purdue vs Wisconsin men's college basketball game originally scheduled for Dec 8, 2026, then the market resolves to Yes.",
+        "prediction": 66.69760000000001,
+        "pointDifference": 12.802399999999992,
+        "probability": 0.8323586744639376,
+        "sampleSize": 1539,
+        "expectedValue": -0.08158592688520619,
+        "projectedScore": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        }
+      },
+      {
+        "ticker": "KXNCAAMBTEAMTOTAL-26DEC08PURWIS-PUR80",
+        "eventTicker": "KXNCAAMBTEAMTOTAL-26DEC08PURWIS",
+        "period": "full",
+        "kind": "teamTotal",
+        "answer": "no",
+        "line": 79.5,
+        "teamSide": "away",
+        "label": "Purdue over 79.5 points",
+        "ask": 0.96,
+        "askSize": 1893.0,
+        "fee": 0.0027,
+        "breakEven": 0.9627,
+        "quoteFetchedAt": "2026-12-08T03:45:18.046522+00:00",
+        "rules": "If Purdue scores more than 79.5 points in the Purdue vs Wisconsin men's college basketball game originally scheduled for Dec 8, 2026, then the market resolves to Yes.",
+        "prediction": 68.09600000000002,
+        "pointDifference": 11.403999999999982,
+        "probability": 0.8830409356725146,
+        "sampleSize": 1539,
+        "expectedValue": -0.08274547037237497,
+        "projectedScore": {
+          "away": 68.09600000000002,
+          "home": 66.69760000000001
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "total": {
+        "id": "2727266333",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4448246145",
+            "price": -109,
+            "changedAt": "2026-12-07T22:20:37Z",
+            "side": "over",
+            "line": 140.5
+          },
+          {
+            "id": "4448246146",
+            "price": -112,
+            "changedAt": "2026-12-07T22:20:37Z",
+            "side": "under",
+            "line": 140.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029163835.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2727266334",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4448246147",
+            "price": -124,
+            "changedAt": "2026-12-07T22:20:33Z",
+            "teamId": "275",
+            "line": -1.5
+          },
+          {
+            "id": "4448246148",
+            "price": 102,
+            "changedAt": "2026-12-07T22:20:33Z",
+            "teamId": "2509",
+            "line": 1.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029163835.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "moneyline": {
+        "id": "2727266335",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4448246149",
+            "price": -148,
+            "changedAt": "2026-12-07T22:20:33Z",
+            "teamId": "275"
+          },
+          {
+            "id": "4448246150",
+            "price": 120,
+            "changedAt": "2026-12-07T22:20:33Z",
+            "teamId": "2509"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-08T03:44:37.894371+00:00",
+        "quoteSavedAt": "2026-12-08T03:44:59.964118+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029163835.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }
