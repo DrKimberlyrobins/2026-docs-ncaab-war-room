@@ -232,7 +232,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 26.5,
+        "price": 104,
+        "outcomeId": "4449720213",
+        "offerId": "2727751409",
+        "teamId": "2870",
+        "side": null,
+        "pointDifference": 8.414199999999994,
+        "breakEven": 0.49019607843137253,
+        "probability": 0.6701298701298701,
+        "expectedValue": 0.3670649350649352,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "score": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        },
+        "sampleSize": 1540,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-09T01:26:42.728104+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 153.5,
+        "price": 120,
+        "outcomeId": "4449685801",
+        "offerId": "2727745567",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": -0.4396000000000413,
+        "breakEven": 0.45454545454545453,
+        "probability": 0.4461038961038961,
+        "expectedValue": -0.018571428571428513,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "score": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        },
+        "sampleSize": 1540,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-09T01:26:42.728104+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 153.5,
+        "price": -148,
+        "outcomeId": "4449685800",
+        "offerId": "2727745567",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": 0.4396000000000413,
+        "breakEven": 0.5967741935483871,
+        "probability": 0.5538961038961039,
+        "expectedValue": -0.07184977184977193,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "score": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        },
+        "sampleSize": 1540,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-09T01:26:42.728104+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -26.5,
+        "price": -125,
+        "outcomeId": "4449720212",
+        "offerId": "2727751409",
+        "teamId": "2752",
+        "side": null,
+        "pointDifference": -8.414199999999994,
+        "breakEven": 0.5555555555555556,
+        "probability": 0.32987012987012987,
+        "expectedValue": -0.4062337662337662,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "score": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        },
+        "sampleSize": 1540,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-09T01:26:42.728104+00:00"
+      }
+    ]
   },
   "reportEvidence": {
     "articles": [
@@ -1566,7 +1659,166 @@
           "away": 67.92690000000002,
           "home": 86.01270000000002
         }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC09PFWXAV-XAV50",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC09PFWXAV",
+        "period": "full",
+        "kind": "spread",
+        "answer": "no",
+        "line": 49.5,
+        "teamSide": "home",
+        "label": "Xavier wins by over 49.5 points",
+        "ask": 0.99,
+        "askSize": 81.0,
+        "fee": 0.0007,
+        "breakEven": 0.9907,
+        "quoteFetchedAt": "2026-12-09T01:27:09.808656+00:00",
+        "rules": "If Xavier wins by more than 49.5 points in the Purdue Fort Wayne vs Xavier men's college basketball game originally scheduled for Dec 9, 2026, then the market resolves to Yes.",
+        "prediction": 18.085800000000006,
+        "pointDifference": 31.414199999999994,
+        "probability": 0.9857235561323816,
+        "sampleSize": 1541,
+        "expectedValue": -0.005023159248630684,
+        "projectedScore": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26DEC09PFWXAV-134",
+        "eventTicker": "KXNCAAMBTOTAL-26DEC09PFWXAV",
+        "period": "full",
+        "kind": "total",
+        "answer": "yes",
+        "line": 133.5,
+        "teamSide": null,
+        "label": "Over 133.5 points",
+        "ask": 0.98,
+        "askSize": 1.0,
+        "fee": 0.0014,
+        "breakEven": 0.9814,
+        "quoteFetchedAt": "2026-12-09T01:27:09.813825+00:00",
+        "rules": "If over 133.5 total points are scored in the Purdue Fort Wayne vs Xavier men's college basketball game originally scheduled for Dec 9, 2026, then the market resolves to Yes.",
+        "prediction": 153.93960000000004,
+        "pointDifference": 20.43960000000004,
+        "probability": 0.90914990266061,
+        "sampleSize": 1541,
+        "expectedValue": -0.07361941852393522,
+        "projectedScore": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        }
+      },
+      {
+        "ticker": "KXNCAAMBTOTAL-26DEC09PFWXAV-134",
+        "eventTicker": "KXNCAAMBTOTAL-26DEC09PFWXAV",
+        "period": "full",
+        "kind": "total",
+        "answer": "no",
+        "line": 133.5,
+        "teamSide": null,
+        "label": "Over 133.5 points",
+        "ask": 0.17,
+        "askSize": 243.0,
+        "fee": 0.0099,
+        "breakEven": 0.1799,
+        "quoteFetchedAt": "2026-12-09T01:27:09.813825+00:00",
+        "rules": "If over 133.5 total points are scored in the Purdue Fort Wayne vs Xavier men's college basketball game originally scheduled for Dec 9, 2026, then the market resolves to Yes.",
+        "prediction": 153.93960000000004,
+        "pointDifference": -20.43960000000004,
+        "probability": 0.09085009733939,
+        "sampleSize": 1541,
+        "expectedValue": -0.4949966796031684,
+        "projectedScore": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        }
+      },
+      {
+        "ticker": "KXNCAAMBSPREAD-26DEC09PFWXAV-XAV50",
+        "eventTicker": "KXNCAAMBSPREAD-26DEC09PFWXAV",
+        "period": "full",
+        "kind": "spread",
+        "answer": "yes",
+        "line": 49.5,
+        "teamSide": "home",
+        "label": "Xavier wins by over 49.5 points",
+        "ask": 0.17,
+        "askSize": 1.0,
+        "fee": 0.0099,
+        "breakEven": 0.1799,
+        "quoteFetchedAt": "2026-12-09T01:27:09.808656+00:00",
+        "rules": "If Xavier wins by more than 49.5 points in the Purdue Fort Wayne vs Xavier men's college basketball game originally scheduled for Dec 9, 2026, then the market resolves to Yes.",
+        "prediction": 18.085800000000006,
+        "pointDifference": -31.414199999999994,
+        "probability": 0.01427644386761843,
+        "sampleSize": 1541,
+        "expectedValue": -0.9206423353662122,
+        "projectedScore": {
+          "away": 67.92690000000002,
+          "home": 86.01270000000002
+        }
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "total": {
+        "id": "2727745567",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4449685800",
+            "price": -148,
+            "changedAt": "2026-12-09T01:08:46Z",
+            "side": "over",
+            "line": 153.5
+          },
+          {
+            "id": "4449685801",
+            "price": 120,
+            "changedAt": "2026-12-09T01:08:46Z",
+            "side": "under",
+            "line": 153.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "quoteSavedAt": "2026-12-09T01:26:42.728104+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028482670.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2727751409",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4449720212",
+            "price": -125,
+            "changedAt": "2026-12-09T01:08:46Z",
+            "teamId": "2752",
+            "line": -26.5
+          },
+          {
+            "id": "4449720213",
+            "price": 104,
+            "changedAt": "2026-12-09T01:08:46Z",
+            "teamId": "2870",
+            "line": 26.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-09T01:26:14.792997+00:00",
+        "quoteSavedAt": "2026-12-09T01:26:42.728104+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028482670.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }
