@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "games": [
+    {
+      "gameId": "401926231",
+      "date": "2026-12-11T17:00Z",
+      "awayName": "Denver Pioneers",
+      "homeName": "UTSA Roadrunners",
+      "actualAway1H": 45.0,
+      "actualHome1H": 35.0,
+      "actualMargin1H": -10.0,
+      "actualTotal1H": 80.0,
+      "models": {
+        "independent": {
+          "version": "independent-1h-efficiency-v1",
+          "projectedAway": 37.18732533285727,
+          "projectedHome": 36.13108715638007,
+          "projectedMargin": -1.0562381764772013,
+          "projectedTotal": 73.31841248923735,
+          "awayError": -7.81267466714273,
+          "homeError": 1.1310871563800688,
+          "marginError": 8.943761823522799,
+          "totalError": -6.681587510762654
+        },
+        "historical": {
+          "version": "first-half-timing-v1",
+          "projectedAway": 33.061757380834564,
+          "projectedHome": 33.07526272652764,
+          "projectedMargin": 0.013505345693076265,
+          "projectedTotal": 66.1370201073622,
+          "awayError": -11.938242619165436,
+          "homeError": -1.9247372734723598,
+          "marginError": 10.013505345693076,
+          "totalError": -13.862979892637796
+        }
+      },
+      "pregamePreparedAt": "2026-12-07T13:05:14.718885+00:00",
+      "ratingsFetchedAt": "2026-12-07T13:05:12.401928+00:00",
+      "resultSource": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=1000&dates=20261211"
+    }
+  ],
+  "summary": {
+    "independent": {
+      "games": 1,
+      "marginMAE": 8.943761823522799,
+      "totalMAE": 6.681587510762654,
+      "marginBias": 8.943761823522799
+    },
+    "historical": {
+      "games": 1,
+      "marginMAE": 10.013505345693076,
+      "totalMAE": 13.862979892637796,
+      "marginBias": 10.013505345693076
+    }
+  },
+  "gradedAt": "2026-12-12T01:52:48.201220+00:00"
+}
