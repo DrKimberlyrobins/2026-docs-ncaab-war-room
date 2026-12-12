@@ -244,7 +244,100 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 5.5,
+        "price": -112,
+        "outcomeId": "4453523645",
+        "offerId": "2728937662",
+        "teamId": "2815",
+        "side": null,
+        "pointDifference": -2.084000000000003,
+        "breakEven": 0.5283018867924528,
+        "probability": 0.5362583790371724,
+        "expectedValue": 0.015060503177505045,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "score": {
+          "away": 74.63919999999999,
+          "home": 67.05519999999999
+        },
+        "sampleSize": 1641,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-12T04:04:56.460494+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 143.5,
+        "price": -112,
+        "outcomeId": "4453523648",
+        "offerId": "2728937663",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 1.8056000000000267,
+        "breakEven": 0.5283018867924528,
+        "probability": 0.5051797684338818,
+        "expectedValue": -0.04376686689300941,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "score": {
+          "away": 74.63919999999999,
+          "home": 67.05519999999999
+        },
+        "sampleSize": 1641,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-12T04:04:56.460494+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 143.5,
+        "price": -109,
+        "outcomeId": "4453523647",
+        "offerId": "2728937663",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -1.8056000000000267,
+        "breakEven": 0.5215311004784688,
+        "probability": 0.4948202315661182,
+        "expectedValue": -0.05121625323560805,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "score": {
+          "away": 74.63919999999999,
+          "home": 67.05519999999999
+        },
+        "sampleSize": 1641,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-12T04:04:56.460494+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -5.5,
+        "price": -109,
+        "outcomeId": "4453523646",
+        "offerId": "2728937662",
+        "teamId": "2459",
+        "side": null,
+        "pointDifference": 2.084000000000003,
+        "breakEven": 0.5215311004784688,
+        "probability": 0.46374162096282756,
+        "expectedValue": -0.11080735063090859,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "score": {
+          "away": 74.63919999999999,
+          "home": 67.05519999999999
+        },
+        "sampleSize": 1641,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-12T04:04:56.460494+00:00"
+      }
+    ]
   },
   "reportEvidence": {
     "articles": [
@@ -271,5 +364,89 @@
         "savedAt": "2026-12-11T18:19:06.717319+00:00"
       }
     ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "moneyline": {
+        "id": "2728931630",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4453502830",
+            "price": 188,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "teamId": "2815"
+          },
+          {
+            "id": "4453502831",
+            "price": -235,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "teamId": "2459"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "quoteSavedAt": "2026-12-12T04:04:56.460494+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885757.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "spread": {
+        "id": "2728937662",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4453523645",
+            "price": -112,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "teamId": "2815",
+            "line": 5.5
+          },
+          {
+            "id": "4453523646",
+            "price": -109,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "teamId": "2459",
+            "line": -5.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "quoteSavedAt": "2026-12-12T04:04:56.460494+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885757.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2728937663",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4453523647",
+            "price": -109,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "side": "over",
+            "line": 143.5
+          },
+          {
+            "id": "4453523648",
+            "price": -112,
+            "changedAt": "2026-12-11T23:21:17Z",
+            "side": "under",
+            "line": 143.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-12T04:04:25.752056+00:00",
+        "quoteSavedAt": "2026-12-12T04:04:56.460494+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028885757.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
   }
 }
