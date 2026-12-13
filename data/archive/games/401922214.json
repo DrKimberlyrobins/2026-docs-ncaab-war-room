@@ -244,6 +244,186 @@
   "result": null,
   "decisionEvidence": {
     "version": "empirical-score-residuals-v1",
-    "markets": []
+    "markets": [
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": 19.5,
+        "price": -107,
+        "outcomeId": "4455093070",
+        "offerId": "2729427281",
+        "teamId": "2016",
+        "side": null,
+        "pointDifference": 9.61099999999999,
+        "breakEven": 0.5169082125603864,
+        "probability": 0.693325661680092,
+        "expectedValue": 0.34129356979232767,
+        "qualified": true,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "score": {
+          "away": 70.24599999999998,
+          "home": 80.13499999999999
+        },
+        "sampleSize": 1738,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-13T08:29:15.228169+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 152.5,
+        "price": -107,
+        "outcomeId": "4455075320",
+        "offerId": "2729433018",
+        "teamId": null,
+        "side": "under",
+        "pointDifference": 2.119000000000028,
+        "breakEven": 0.5169082125603864,
+        "probability": 0.5103567318757192,
+        "expectedValue": -0.012674359829216015,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "score": {
+          "away": 70.24599999999998,
+          "home": 80.13499999999999
+        },
+        "sampleSize": 1738,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-13T08:29:15.228169+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "total",
+        "line": 152.5,
+        "price": -114,
+        "outcomeId": "4455075319",
+        "offerId": "2729433018",
+        "teamId": null,
+        "side": "over",
+        "pointDifference": -2.119000000000028,
+        "breakEven": 0.5327102803738317,
+        "probability": 0.4896432681242808,
+        "expectedValue": -0.08084509317020969,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "score": {
+          "away": 70.24599999999998,
+          "home": 80.13499999999999
+        },
+        "sampleSize": 1738,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-13T08:29:15.228169+00:00"
+      },
+      {
+        "period": "full",
+        "kind": "spread",
+        "line": -19.5,
+        "price": -114,
+        "outcomeId": "4455093069",
+        "offerId": "2729427281",
+        "teamId": "526",
+        "side": null,
+        "pointDifference": -9.61099999999999,
+        "breakEven": 0.5327102803738317,
+        "probability": 0.3066743383199079,
+        "expectedValue": -0.42431308420648856,
+        "qualified": false,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "score": {
+          "away": 70.24599999999998,
+          "home": 80.13499999999999
+        },
+        "sampleSize": 1738,
+        "pushProbability": 0.0,
+        "evaluatedAt": "2026-12-13T08:29:15.228169+00:00"
+      }
+    ]
+  },
+  "additionalMarkets": {
+    "half": {},
+    "full": {
+      "spread": {
+        "id": "2729427281",
+        "criterionId": "1001159512",
+        "label": "Point Spread",
+        "period": "full",
+        "kind": "spread",
+        "outcomes": [
+          {
+            "id": "4455093069",
+            "price": -114,
+            "changedAt": "2026-12-13T08:16:13Z",
+            "teamId": "526",
+            "line": -19.5
+          },
+          {
+            "id": "4455093070",
+            "price": -107,
+            "changedAt": "2026-12-13T08:16:13Z",
+            "teamId": "2016",
+            "line": 19.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "quoteSavedAt": "2026-12-13T08:29:15.228169+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029150156.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "moneyline": {
+        "id": "2729427284",
+        "criterionId": "1001159732",
+        "label": "Moneyline",
+        "period": "full",
+        "kind": "moneyline",
+        "outcomes": [
+          {
+            "id": "4455093075",
+            "price": -3335,
+            "changedAt": "2026-12-13T08:16:11Z",
+            "teamId": "526"
+          },
+          {
+            "id": "4455093076",
+            "price": 1300,
+            "changedAt": "2026-12-13T08:16:11Z",
+            "teamId": "2016"
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "quoteSavedAt": "2026-12-13T08:29:15.228169+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029150156.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      },
+      "total": {
+        "id": "2729433018",
+        "criterionId": "1001159509",
+        "label": "Total Points - Including Overtime",
+        "period": "full",
+        "kind": "total",
+        "outcomes": [
+          {
+            "id": "4455075319",
+            "price": -114,
+            "changedAt": "2026-12-13T08:16:13Z",
+            "side": "over",
+            "line": 152.5
+          },
+          {
+            "id": "4455075320",
+            "price": -107,
+            "changedAt": "2026-12-13T08:16:13Z",
+            "side": "under",
+            "line": 152.5
+          }
+        ],
+        "main": true,
+        "quoteFetchedAt": "2026-12-13T08:28:53.401727+00:00",
+        "quoteSavedAt": "2026-12-13T08:29:15.228169+00:00",
+        "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029150156.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
+      }
+    }
+  },
+  "reportEvidence": {
+    "articles": []
   }
 }
