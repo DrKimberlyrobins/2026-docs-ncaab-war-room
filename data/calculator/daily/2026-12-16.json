@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
-  "preparedAt": "2026-12-16T17:10:20.233204+00:00",
-  "ratingsFetchedAt": "2026-12-16T17:10:20.077718+00:00",
+  "preparedAt": "2026-12-16T23:57:18.583257+00:00",
+  "ratingsFetchedAt": "2026-12-16T23:57:18.020999+00:00",
   "ratingSource": "https://kenpom.com/",
   "scheduleSource": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=1000&dates=20261216",
-  "scheduleFetchedAt": "2026-12-16T17:10:20.233204+00:00",
+  "scheduleFetchedAt": "2026-12-16T23:57:18.583257+00:00",
   "season": 2027,
   "ratedTeams": 365,
   "config": {
@@ -21,51 +21,6 @@
   "independentFirstHalfGames": 44,
   "matchups": [
     {
-      "id": "401926786",
-      "date": "2026-12-16T17:00Z",
-      "awayName": "Reinhardt Eagles",
-      "homeName": "Jacksonville State Gamecocks",
-      "awayId": "2890",
-      "homeId": "55",
-      "location": "Home",
-      "model": null,
-      "matchedTeams": {
-        "away": null,
-        "home": "Jacksonville St."
-      },
-      "error": "Game started before a pregame projection was saved."
-    },
-    {
-      "id": "401921101",
-      "date": "2026-12-16T17:00Z",
-      "awayName": "College of Biblical Studies Ambassadors",
-      "homeName": "Rice Owls",
-      "awayId": "128256",
-      "homeId": "242",
-      "location": "Home",
-      "model": null,
-      "matchedTeams": {
-        "away": null,
-        "home": "Rice"
-      },
-      "error": "Game started before a pregame projection was saved."
-    },
-    {
-      "id": "401928400",
-      "date": "2026-12-16T17:00Z",
-      "awayName": "Ecclesia Royals",
-      "homeName": "Arkansas-Pine Bluff Golden Lions",
-      "awayId": "3120",
-      "homeId": "2029",
-      "location": "Home",
-      "model": null,
-      "matchedTeams": {
-        "away": null,
-        "home": "Arkansas Pine Bluff"
-      },
-      "error": "Game started before a pregame projection was saved."
-    },
-    {
       "id": "401924708",
       "date": "2026-12-16T23:00Z",
       "awayName": "Norfolk State Spartans",
@@ -74,13 +29,13 @@
       "homeId": "171",
       "location": "Home",
       "model": {
-        "away": 65.20020000000001,
-        "home": 76.0026,
-        "total": 141.20280000000002,
-        "homeMargin": 10.802399999999992,
-        "possessions": 64.30000000000001,
-        "awayEfficiency": 101.4,
-        "homeEfficiency": 118.19999999999999,
+        "away": 64.7192,
+        "home": 74.65639999999998,
+        "total": 139.37559999999996,
+        "homeMargin": 9.937199999999976,
+        "possessions": 63.69999999999999,
+        "awayEfficiency": 101.60000000000002,
+        "homeEfficiency": 117.19999999999999,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -89,10 +44,10 @@
         "home": "Columbia"
       },
       "firstHalf": {
-        "away": 31.609767904471692,
-        "home": 33.81933875598086,
-        "total": 65.42910666045255,
-        "homeMargin": 2.2095708515091665,
+        "away": 31.37657385963669,
+        "home": 33.22031196172248,
+        "total": 64.59688582135917,
+        "homeMargin": 1.8437381020857906,
         "awayScoringShare": 0.4848109040228663,
         "homeScoringShare": 0.4449760765550239,
         "modelVersion": "first-half-timing-v1",
@@ -259,14 +214,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 34.34520836769863,
-        "home": 40.19140503498182,
-        "homeMargin": 5.846196667283188,
-        "total": 74.53661340268044,
-        "firstHalfPossessions": 33.94985272427555,
-        "awayEfficiency": 101.1645283018868,
-        "homeEfficiency": 118.38462264150944,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 34.2561987449555,
+        "home": 39.667509050579135,
+        "homeMargin": 5.411310305623637,
+        "total": 73.92370779553463,
+        "firstHalfPossessions": 33.799963017731244,
+        "awayEfficiency": 101.34981132075474,
+        "homeEfficiency": 117.35962264150945,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -281,7 +236,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401923450",
@@ -296,11 +261,7 @@
         "away": null,
         "home": "UMass Lowell"
       },
-      "error": "Source identity or D-I rating unavailable: Fisher Eagles",
-      "firstHalf": null,
-      "firstHalfStatus": "Full-game matchup ratings unavailable.",
-      "independentFirstHalf": null,
-      "independentFirstHalfStatus": "Verified pre-tipoff ratings or matched teams unavailable."
+      "error": "Game started before a pregame projection was saved."
     },
     {
       "id": "401906788",
@@ -311,13 +272,13 @@
       "homeId": "61",
       "location": "Home",
       "model": {
-        "away": 64.06400000000001,
-        "home": 87.4368,
-        "total": 151.50080000000003,
-        "homeMargin": 23.372799999999998,
-        "possessions": 70.4,
-        "awayEfficiency": 91.0,
-        "homeEfficiency": 124.19999999999999,
+        "away": 64.34559999999999,
+        "home": 87.01439999999998,
+        "total": 151.35999999999996,
+        "homeMargin": 22.66879999999999,
+        "possessions": 70.39999999999998,
+        "awayEfficiency": 91.4,
+        "homeEfficiency": 123.60000000000002,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -326,10 +287,10 @@
         "home": "Georgia"
       },
       "firstHalf": {
-        "away": 30.84452156910669,
-        "home": 43.561519740122385,
-        "total": 74.40604130922907,
-        "homeMargin": 12.716998171015696,
+        "away": 30.98010188369616,
+        "home": 43.35107761577395,
+        "total": 74.33117949947011,
+        "homeMargin": 12.370975732077792,
         "awayScoringShare": 0.48146418533196,
         "homeScoringShare": 0.49820578680970007,
         "modelVersion": "first-half-timing-v1",
@@ -484,14 +445,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 32.444430055919845,
-        "home": 44.312761229209194,
-        "homeMargin": 11.868331173289349,
-        "total": 76.75719128512904,
-        "firstHalfPossessions": 35.46420730821429,
-        "awayEfficiency": 91.485,
-        "homeEfficiency": 124.95066037735849,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 32.58039813404149,
+        "home": 44.09172500799699,
+        "homeMargin": 11.511326873955504,
+        "total": 76.67212314203849,
+        "firstHalfPossessions": 35.468577642753026,
+        "awayEfficiency": 91.85707547169811,
+        "homeEfficiency": 124.31207547169814,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -506,7 +467,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401926136",
@@ -517,13 +488,13 @@
       "homeId": "164",
       "location": "Home",
       "model": {
-        "away": 54.17999999999999,
-        "home": 72.84199999999998,
-        "total": 127.02199999999998,
-        "homeMargin": 18.661999999999992,
-        "possessions": 60.19999999999999,
-        "awayEfficiency": 90.0,
-        "homeEfficiency": 121.0,
+        "away": 54.420400000000015,
+        "home": 73.7484,
+        "total": 128.16880000000003,
+        "homeMargin": 19.32799999999999,
+        "possessions": 60.400000000000006,
+        "awayEfficiency": 90.10000000000002,
+        "homeEfficiency": 122.1,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -532,10 +503,10 @@
         "home": "Rutgers"
       },
       "firstHalf": {
-        "away": 25.421292846187683,
-        "home": 33.73530682405397,
-        "total": 59.156599670241654,
-        "homeMargin": 8.314013977866288,
+        "away": 25.534088689676498,
+        "home": 34.1550877485937,
+        "total": 59.689176438270195,
+        "homeMargin": 8.620999058917203,
         "awayScoringShare": 0.4692006800699093,
         "homeScoringShare": 0.46312988144276623,
         "modelVersion": "first-half-timing-v1",
@@ -690,14 +661,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 29.7376755853553,
-        "home": 39.924310640984665,
-        "homeMargin": 10.186635055629363,
-        "total": 69.66198622633996,
-        "firstHalfPossessions": 32.8941484157897,
-        "awayEfficiency": 90.40415094339623,
-        "homeEfficiency": 121.37207547169812,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 29.811948178828967,
+        "home": 40.3561418979195,
+        "homeMargin": 10.544193719090533,
+        "total": 70.16809007674847,
+        "firstHalfPossessions": 32.944195239829426,
+        "awayEfficiency": 90.4922641509434,
+        "homeEfficiency": 122.49849056603773,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -712,7 +683,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401926115",
@@ -727,11 +708,7 @@
         "away": null,
         "home": "Furman"
       },
-      "error": "Source identity or D-I rating unavailable: Tennessee Wesleyan Bulldogs",
-      "firstHalf": null,
-      "firstHalfStatus": "Full-game matchup ratings unavailable.",
-      "independentFirstHalf": null,
-      "independentFirstHalfStatus": "Verified pre-tipoff ratings or matched teams unavailable."
+      "error": "Game started before a pregame projection was saved."
     },
     {
       "id": "401920242",
@@ -742,13 +719,13 @@
       "homeId": "218",
       "location": "Home",
       "model": {
-        "away": 71.31239999999998,
-        "home": 77.25509999999997,
-        "total": 148.56749999999994,
-        "homeMargin": 5.942699999999988,
-        "possessions": 63.89999999999998,
-        "awayEfficiency": 111.60000000000002,
-        "homeEfficiency": 120.9,
+        "away": 69.76800000000003,
+        "home": 77.06780000000003,
+        "total": 146.83580000000006,
+        "homeMargin": 7.299800000000005,
+        "possessions": 64.60000000000002,
+        "awayEfficiency": 108.0,
+        "homeEfficiency": 119.30000000000001,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -757,10 +734,10 @@
         "home": "Temple"
       },
       "firstHalf": {
-        "away": 32.38157788331071,
-        "home": 36.9400681950317,
-        "total": 69.32164607834241,
-        "homeMargin": 4.558490311720988,
+        "away": 31.680295793758493,
+        "home": 36.85050938567248,
+        "total": 68.53080517943097,
+        "homeMargin": 5.170213591913988,
         "awayScoringShare": 0.4540806070656817,
         "homeScoringShare": 0.4781570174012034,
         "modelVersion": "first-half-timing-v1",
@@ -903,14 +880,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 37.739153332229186,
-        "home": 41.089031368980926,
-        "homeMargin": 3.34987803675174,
-        "total": 78.82818470121012,
-        "firstHalfPossessions": 33.84940915289364,
-        "awayEfficiency": 111.491320754717,
-        "homeEfficiency": 121.38773584905661,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 36.63680166140069,
+        "home": 40.72606701309371,
+        "homeMargin": 4.089265351693022,
+        "total": 77.3628686744944,
+        "firstHalfPossessions": 34.02344779707077,
+        "awayEfficiency": 107.68103773584906,
+        "homeEfficiency": 119.69999999999999,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -925,7 +902,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401917180",
@@ -936,13 +923,13 @@
       "homeId": "213",
       "location": "Home",
       "model": {
-        "away": 67.77599999999998,
-        "home": 72.83200000000001,
-        "total": 140.608,
-        "homeMargin": 5.056000000000026,
-        "possessions": 64.0,
-        "awayEfficiency": 105.89999999999998,
-        "homeEfficiency": 113.80000000000001,
+        "away": 67.7556,
+        "home": 72.34920000000002,
+        "total": 140.1048,
+        "homeMargin": 4.593600000000023,
+        "possessions": 63.80000000000001,
+        "awayEfficiency": 106.19999999999999,
+        "homeEfficiency": 113.4,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -951,10 +938,10 @@
         "home": "Penn St."
       },
       "firstHalf": {
-        "away": 32.67293466275659,
-        "home": 36.27419314641745,
-        "total": 68.94712780917405,
-        "homeMargin": 3.601258483660864,
+        "away": 32.663100387096776,
+        "home": 36.033733177570106,
+        "total": 68.69683356466689,
+        "homeMargin": 3.37063279047333,
         "awayScoringShare": 0.48207233626588464,
         "homeScoringShare": 0.49805295950155765,
         "modelVersion": "first-half-timing-v1",
@@ -1109,14 +1096,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 35.86521807062362,
-        "home": 38.56491552767641,
-        "homeMargin": 2.6996974570527925,
-        "total": 74.43013359830003,
-        "firstHalfPossessions": 33.86923382658663,
-        "awayEfficiency": 105.8932075471698,
-        "homeEfficiency": 113.86415094339623,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 35.91271988195826,
+        "home": 38.35641311203146,
+        "homeMargin": 2.443693230073201,
+        "total": 74.26913299398973,
+        "firstHalfPossessions": 33.81612041615655,
+        "awayEfficiency": 106.2,
+        "homeEfficiency": 113.42641509433963,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -1131,7 +1118,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401911053",
@@ -1142,13 +1139,13 @@
       "homeId": "2084",
       "location": "Home",
       "model": {
-        "away": 68.38799999999999,
-        "home": 63.775499999999994,
-        "total": 132.1635,
-        "homeMargin": -4.612499999999997,
-        "possessions": 61.5,
-        "awayEfficiency": 111.19999999999999,
-        "homeEfficiency": 103.69999999999999,
+        "away": 70.6002,
+        "home": 64.58099999999999,
+        "total": 135.1812,
+        "homeMargin": -6.019200000000012,
+        "possessions": 62.69999999999999,
+        "awayEfficiency": 112.60000000000002,
+        "homeEfficiency": 103.0,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -1157,10 +1154,10 @@
         "home": "Buffalo"
       },
       "firstHalf": {
-        "away": 34.68069610430983,
-        "home": 32.69308616940632,
-        "total": 67.37378227371616,
-        "homeMargin": -1.9876099349035101,
+        "away": 35.80253964297092,
+        "home": 33.106007760134055,
+        "total": 68.90854740310498,
+        "homeMargin": -2.696531882836865,
         "awayScoringShare": 0.5071166886633596,
         "homeScoringShare": 0.5126276731567189,
         "modelVersion": "first-half-timing-v1",
@@ -1291,14 +1288,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 36.99425320809094,
-        "home": 34.46691959107891,
-        "homeMargin": -2.527333617012026,
-        "total": 71.46117279916984,
-        "firstHalfPossessions": 33.2498496237201,
-        "awayEfficiency": 111.26141509433961,
-        "homeEfficiency": 103.66037735849056,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 37.80489254731779,
+        "home": 34.5527525978832,
+        "homeMargin": -3.252139949434593,
+        "total": 72.35764514520099,
+        "firstHalfPossessions": 33.54940386951756,
+        "awayEfficiency": 112.68424528301887,
+        "homeEfficiency": 102.9906603773585,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -1313,7 +1310,17 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
     },
     {
       "id": "401909521",
@@ -1324,13 +1331,13 @@
       "homeId": "46",
       "location": "Home",
       "model": {
-        "away": 70.95,
-        "home": 88.11,
-        "total": 159.06,
-        "homeMargin": 17.159999999999997,
+        "away": 71.214,
+        "home": 88.44,
+        "total": 159.654,
+        "homeMargin": 17.226,
         "possessions": 66.0,
-        "awayEfficiency": 107.5,
-        "homeEfficiency": 133.5,
+        "awayEfficiency": 107.9,
+        "homeEfficiency": 134.0,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -1339,10 +1346,10 @@
         "home": "Georgetown"
       },
       "firstHalf": {
-        "away": 31.715695351330282,
-        "home": 39.054605263157896,
-        "total": 70.77030061448818,
-        "homeMargin": 7.3389099118276135,
+        "away": 31.833707241009648,
+        "home": 39.20087719298245,
+        "total": 71.03458443399211,
+        "homeMargin": 7.367169951972805,
         "awayScoringShare": 0.44701473363397154,
         "homeScoringShare": 0.4432482721956406,
         "modelVersion": "first-half-timing-v1",
@@ -1485,14 +1492,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 36.94919806381357,
-        "home": 46.497259497757106,
-        "homeMargin": 9.548061433943538,
-        "total": 83.44645756157067,
-        "firstHalfPossessions": 34.37237262686415,
-        "awayEfficiency": 107.49679245283019,
-        "homeEfficiency": 135.27509433962263,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "away": 37.08643522614863,
+        "home": 46.69313585728186,
+        "homeMargin": 9.60670063113323,
+        "total": 83.77957108343048,
+        "firstHalfPossessions": 34.37171802514387,
+        "awayEfficiency": 107.89811320754718,
+        "homeEfficiency": 135.84754716981132,
+        "ratingsAt": "2026-12-12T14:40:18.323851+00:00",
         "tipoffAt": "2026-12-16T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -1507,7 +1514,62 @@
         "coverProbability": null,
         "status": "BASELINE_UNCALIBRATED"
       },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline."
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401928400",
+      "date": "2026-12-16T17:00Z",
+      "awayName": "Ecclesia Royals",
+      "homeName": "Arkansas-Pine Bluff Golden Lions",
+      "awayId": "3120",
+      "homeId": "2029",
+      "location": "Home",
+      "model": null,
+      "matchedTeams": {
+        "away": null,
+        "home": "Arkansas Pine Bluff"
+      },
+      "error": "Game started before a pregame projection was saved."
+    },
+    {
+      "id": "401926786",
+      "date": "2026-12-16T17:00Z",
+      "awayName": "Reinhardt Eagles",
+      "homeName": "Jacksonville State Gamecocks",
+      "awayId": "2890",
+      "homeId": "55",
+      "location": "Home",
+      "model": null,
+      "matchedTeams": {
+        "away": null,
+        "home": "Jacksonville St."
+      },
+      "error": "Game started before a pregame projection was saved."
+    },
+    {
+      "id": "401921101",
+      "date": "2026-12-16T17:00Z",
+      "awayName": "College of Biblical Studies Ambassadors",
+      "homeName": "Rice Owls",
+      "awayId": "128256",
+      "homeId": "242",
+      "location": "Home",
+      "model": null,
+      "matchedTeams": {
+        "away": null,
+        "home": "Rice"
+      },
+      "error": "Game started before a pregame projection was saved."
     },
     {
       "id": "401921725",
@@ -1698,7 +1760,7 @@
         "firstHalfPossessions": 35.79106033634656,
         "awayEfficiency": 84.7417924528302,
         "homeEfficiency": 133.33216981132077,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -1904,7 +1966,7 @@
         "firstHalfPossessions": 32.12452334276728,
         "awayEfficiency": 99.10783018867924,
         "homeEfficiency": 134.07962264150945,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -2134,7 +2196,7 @@
         "firstHalfPossessions": 34.16833329268491,
         "awayEfficiency": 108.61584905660378,
         "homeEfficiency": 117.09999999999998,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -2390,7 +2452,7 @@
         "firstHalfPossessions": 33.74907406137241,
         "awayEfficiency": 112.44622641509433,
         "homeEfficiency": 109.87896226415094,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -2596,7 +2658,7 @@
         "firstHalfPossessions": 33.59940475663222,
         "awayEfficiency": 103.8956603773585,
         "homeEfficiency": 124.09556603773584,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -2814,7 +2876,7 @@
         "firstHalfPossessions": 35.10854596818273,
         "awayEfficiency": 113.05716981132076,
         "homeEfficiency": 119.71698113207547,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -3008,7 +3070,7 @@
         "firstHalfPossessions": 35.98610843089316,
         "awayEfficiency": 102.13528301886792,
         "homeEfficiency": 122.92018867924529,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -3226,7 +3288,7 @@
         "firstHalfPossessions": 34.56124997739521,
         "awayEfficiency": 109.40000000000002,
         "homeEfficiency": 112.74264150943395,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -3444,7 +3506,7 @@
         "firstHalfPossessions": 33.60446398917858,
         "awayEfficiency": 83.81141509433962,
         "homeEfficiency": 113.97452830188679,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -3650,7 +3712,7 @@
         "firstHalfPossessions": 33.58440858493715,
         "awayEfficiency": 105.04981132075473,
         "homeEfficiency": 103.50792452830188,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -3856,7 +3918,7 @@
         "firstHalfPossessions": 33.7,
         "awayEfficiency": 109.4272641509434,
         "homeEfficiency": 117.70311320754716,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -4062,7 +4124,7 @@
         "firstHalfPossessions": 35.26414609770099,
         "awayEfficiency": 102.66415094339622,
         "homeEfficiency": 102.5729245283019,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -4268,7 +4330,7 @@
         "firstHalfPossessions": 36.15591237958185,
         "awayEfficiency": 106.07198113207546,
         "homeEfficiency": 105.85650943396226,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -4462,7 +4524,7 @@
         "firstHalfPossessions": 33.78801562684616,
         "awayEfficiency": 94.18377358490568,
         "homeEfficiency": 119.47471698113208,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -4644,7 +4706,7 @@
         "firstHalfPossessions": 34.668429442361536,
         "awayEfficiency": 119.18301886792453,
         "homeEfficiency": 111.95943396226416,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -4826,7 +4888,7 @@
         "firstHalfPossessions": 34.39949127530813,
         "awayEfficiency": 113.52764150943395,
         "homeEfficiency": 103.66981132075472,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -5032,7 +5094,7 @@
         "firstHalfPossessions": 34.149963396759304,
         "awayEfficiency": 89.50754716981133,
         "homeEfficiency": 127.22830188679244,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -5226,7 +5288,7 @@
         "firstHalfPossessions": 34.36277055186325,
         "awayEfficiency": 101.81103773584906,
         "homeEfficiency": 127.09858490566039,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -5252,13 +5314,13 @@
       "homeId": "58",
       "location": "Home",
       "model": {
-        "away": 90.2054,
-        "home": 81.57959999999999,
+        "away": 90.1323,
+        "home": 81.65269999999998,
         "total": 171.78499999999997,
-        "homeMargin": -8.625800000000012,
+        "homeMargin": -8.47960000000002,
         "possessions": 73.1,
-        "awayEfficiency": 123.4,
-        "homeEfficiency": 111.6,
+        "awayEfficiency": 123.30000000000001,
+        "homeEfficiency": 111.69999999999999,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -5267,10 +5329,10 @@
         "home": "South Florida"
       },
       "firstHalf": {
-        "away": 44.787898485650594,
-        "home": 33.596162716231134,
-        "total": 78.38406120188174,
-        "homeMargin": -11.19173576941946,
+        "away": 44.751603592226246,
+        "home": 33.62626680468654,
+        "total": 78.37787039691278,
+        "homeMargin": -11.125336787539709,
         "awayScoringShare": 0.49651016996377817,
         "homeScoringShare": 0.41182063550484604,
         "modelVersion": "first-half-timing-v1",
@@ -5413,14 +5475,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 44.618456338708086,
-        "home": 40.16584996278991,
-        "homeMargin": -4.452606375918172,
-        "total": 84.78430630149799,
+        "away": 44.582181170953035,
+        "home": 40.20550035761992,
+        "homeMargin": -4.376680813333117,
+        "total": 84.78768152857296,
         "firstHalfPossessions": 36.13879494393802,
-        "awayEfficiency": 123.46415094339623,
-        "homeEfficiency": 111.14330188679244,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "awayEfficiency": 123.36377358490567,
+        "homeEfficiency": 111.25301886792452,
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -5638,7 +5700,7 @@
         "firstHalfPossessions": 35.270313296028434,
         "awayEfficiency": 92.02754716981133,
         "homeEfficiency": 119.92924528301887,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -5844,7 +5906,7 @@
         "firstHalfPossessions": 34.442887509615105,
         "awayEfficiency": 100.06641509433962,
         "homeEfficiency": 113.11518867924528,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -6062,7 +6124,7 @@
         "firstHalfPossessions": 35.849965132479554,
         "awayEfficiency": 100.32886792452831,
         "homeEfficiency": 116.27433962264152,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T00:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -6268,7 +6330,7 @@
         "firstHalfPossessions": 33.24864658899667,
         "awayEfficiency": 95.0270754716981,
         "homeEfficiency": 128.15,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -6462,7 +6524,7 @@
         "firstHalfPossessions": 35.2036929880943,
         "awayEfficiency": 104.21905660377358,
         "homeEfficiency": 118.42584905660377,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -6692,7 +6754,7 @@
         "firstHalfPossessions": 32.57602646118768,
         "awayEfficiency": 112.455,
         "homeEfficiency": 103.7154716981132,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -6898,7 +6960,7 @@
         "firstHalfPossessions": 32.67491392490576,
         "awayEfficiency": 96.76415094339623,
         "homeEfficiency": 116.27433962264152,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -7092,7 +7154,7 @@
         "firstHalfPossessions": 34.540736819008366,
         "awayEfficiency": 97.75018867924528,
         "homeEfficiency": 126.72603773584905,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -7310,7 +7372,7 @@
         "firstHalfPossessions": 33.31215994197915,
         "awayEfficiency": 101.36500000000001,
         "homeEfficiency": 108.68641509433962,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -7528,7 +7590,7 @@
         "firstHalfPossessions": 34.47912411880557,
         "awayEfficiency": 112.27707547169813,
         "homeEfficiency": 115.77169811320753,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -7746,7 +7808,7 @@
         "firstHalfPossessions": 33.173408025103484,
         "awayEfficiency": 98.62584905660377,
         "homeEfficiency": 113.25226415094339,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -7964,7 +8026,7 @@
         "firstHalfPossessions": 34.026092928809796,
         "awayEfficiency": 89.40471698113207,
         "homeEfficiency": 126.0388679245283,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -8170,7 +8232,7 @@
         "firstHalfPossessions": 32.920814084709384,
         "awayEfficiency": 109.20990566037736,
         "homeEfficiency": 105.20066037735849,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T01:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -8352,7 +8414,7 @@
         "firstHalfPossessions": 35.57246125867593,
         "awayEfficiency": 102.27358490566037,
         "homeEfficiency": 117.06594339622642,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -8560,7 +8622,7 @@
         "firstHalfPossessions": 36.069585525758406,
         "awayEfficiency": 102.00716981132075,
         "homeEfficiency": 115.12490566037735,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -8766,7 +8828,7 @@
         "firstHalfPossessions": 34.57491865500192,
         "awayEfficiency": 92.17547169811321,
         "homeEfficiency": 126.95396226415095,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -8972,7 +9034,7 @@
         "firstHalfPossessions": 34.163796627424176,
         "awayEfficiency": 104.4854716981132,
         "homeEfficiency": 109.81556603773583,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -9154,7 +9216,7 @@
         "firstHalfPossessions": 34.642928571354936,
         "awayEfficiency": 98.49462264150942,
         "homeEfficiency": 125.32528301886794,
-        "ratingsAt": "2026-12-16T17:10:20.077718+00:00",
+        "ratingsAt": "2026-12-16T23:57:18.020999+00:00",
         "tipoffAt": "2026-12-17T03:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
