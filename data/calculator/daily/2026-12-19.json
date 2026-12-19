@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "preparedAt": "2026-12-19T21:09:51.642483+00:00",
-  "ratingsFetchedAt": "2026-12-19T21:09:51.107134+00:00",
+  "preparedAt": "2026-12-19T21:15:04.306667+00:00",
+  "ratingsFetchedAt": "2026-12-19T21:15:03.840381+00:00",
   "ratingSource": "https://kenpom.com/",
   "scheduleSource": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=1000&dates=20261219",
-  "scheduleFetchedAt": "2026-12-19T21:09:51.642483+00:00",
+  "scheduleFetchedAt": "2026-12-19T21:15:04.306667+00:00",
   "season": 2027,
   "ratedTeams": 365,
   "config": {
@@ -1481,6 +1481,198 @@
         "firstHalfPossessions": 34.42546295984994,
         "awayEfficiency": 111.14415094339623,
         "homeEfficiency": 113.11405660377359,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T19:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401911056",
+      "date": "2026-12-19T19:00Z",
+      "awayName": "Bowling Green Falcons",
+      "homeName": "Akron Zips",
+      "awayId": "189",
+      "homeId": "2006",
+      "location": "Home",
+      "model": {
+        "away": 67.34700000000001,
+        "home": 72.45,
+        "total": 139.79700000000003,
+        "homeMargin": 5.102999999999994,
+        "possessions": 63.0,
+        "awayEfficiency": 106.9,
+        "homeEfficiency": 115.0,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Bowling Green",
+        "home": "Akron"
+      },
+      "firstHalf": {
+        "away": 31.180772152927066,
+        "home": 35.64929851315288,
+        "total": 66.83007066607995,
+        "homeMargin": 4.4685263602258125,
+        "awayScoringShare": 0.46298680197970304,
+        "homeScoringShare": 0.49205380970535373,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.44879518072289154,
+          "allowingShare": 0.4459016393442623,
+          "firstScoredAverage": 37.25,
+          "firstAllowedAverage": 34.0,
+          "samples": [
+            {
+              "id": "401911018",
+              "date": "2026-11-18T00:00Z",
+              "firstScored": 27.0,
+              "secondScored": 46.0,
+              "firstAllowed": 34.0,
+              "secondAllowed": 43.0
+            },
+            {
+              "id": "401911013",
+              "date": "2026-11-13T00:00Z",
+              "firstScored": 44.0,
+              "secondScored": 44.0,
+              "firstAllowed": 31.0,
+              "secondAllowed": 45.0
+            },
+            {
+              "id": "401911010",
+              "date": "2026-11-10T00:00Z",
+              "firstScored": 44.0,
+              "secondScored": 51.0,
+              "firstAllowed": 37.0,
+              "secondAllowed": 42.0
+            },
+            {
+              "id": "401910994",
+              "date": "2026-11-02T23:00Z",
+              "firstScored": 34.0,
+              "secondScored": 42.0,
+              "firstAllowed": 34.0,
+              "secondAllowed": 39.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911018",
+              "fetchedAt": "2026-11-18T08:48:50.898576+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911013",
+              "fetchedAt": "2026-11-13T10:55:00.378405+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911010",
+              "fetchedAt": "2026-11-10T09:07:27.417981+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910994",
+              "fetchedAt": "2026-11-03T17:00:25.808240+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.5382059800664452,
+          "allowingShare": 0.47717842323651455,
+          "firstScoredAverage": 40.5,
+          "firstAllowedAverage": 28.75,
+          "samples": [
+            {
+              "id": "401924941",
+              "date": "2026-11-18T00:00Z",
+              "firstScored": 18.0,
+              "secondScored": 31.0,
+              "firstAllowed": 33.0,
+              "secondAllowed": 20.0
+            },
+            {
+              "id": "401919004",
+              "date": "2026-11-14T17:00Z",
+              "firstScored": 36.0,
+              "secondScored": 29.0,
+              "firstAllowed": 26.0,
+              "secondAllowed": 37.0
+            },
+            {
+              "id": "401928833",
+              "date": "2026-11-10T00:00Z",
+              "firstScored": 62.0,
+              "secondScored": 50.0,
+              "firstAllowed": 27.0,
+              "secondAllowed": 37.0
+            },
+            {
+              "id": "401910993",
+              "date": "2026-11-03T01:00Z",
+              "firstScored": 46.0,
+              "secondScored": 29.0,
+              "firstAllowed": 29.0,
+              "secondAllowed": 32.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924941",
+              "fetchedAt": "2026-11-18T08:48:51.004251+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919004",
+              "fetchedAt": "2026-11-15T06:24:04.094861+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928833",
+              "fetchedAt": "2026-11-10T09:07:27.656044+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910993",
+              "fetchedAt": "2026-11-03T17:00:32.276363+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 35.89459682202908,
+        "home": 38.71135203393804,
+        "homeMargin": 2.816755211908962,
+        "total": 74.60594885596711,
+        "firstHalfPossessions": 33.623429331345726,
+        "awayEfficiency": 106.75471698113208,
+        "homeEfficiency": 115.13207547169812,
         "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
         "tipoffAt": "2026-12-19T19:00Z",
         "assumptions": {
@@ -4600,1281 +4792,6 @@
           "firstHalfPaceFactor": 0.5,
           "homeAdvantageFullGame": 0.0,
           "neutral": true,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401924748",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "St. Joseph's Brooklyn Bears",
-      "homeName": "Yale Bulldogs",
-      "awayId": "2990",
-      "homeId": "43",
-      "location": "Home",
-      "model": null,
-      "matchedTeams": {
-        "away": null,
-        "home": "Yale"
-      },
-      "error": "Game started before a pregame projection was saved."
-    },
-    {
-      "id": "401922237",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "Queens University Royals",
-      "homeName": "North Alabama Lions",
-      "awayId": "2511",
-      "homeId": "2453",
-      "location": "Home",
-      "model": {
-        "away": 86.59080000000002,
-        "home": 81.06220000000002,
-        "total": 167.65300000000002,
-        "homeMargin": -5.528599999999997,
-        "possessions": 71.80000000000001,
-        "awayEfficiency": 120.6,
-        "homeEfficiency": 112.9,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "Queens",
-        "home": "North Alabama"
-      },
-      "firstHalf": {
-        "away": 45.94275187419375,
-        "home": 38.55301892771834,
-        "total": 84.4957708019121,
-        "homeMargin": -7.389732946475412,
-        "awayScoringShare": 0.5305731310277044,
-        "homeScoringShare": 0.47559798435915057,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.5022421524663677,
-          "allowingShare": 0.47305389221556887,
-          "firstScoredAverage": 44.8,
-          "firstAllowedAverage": 47.4,
-          "samples": [
-            {
-              "id": "401922230",
-              "date": "2026-11-14T19:00Z",
-              "firstScored": 46.0,
-              "secondScored": 51.0,
-              "firstAllowed": 40.0,
-              "secondAllowed": 52.0
-            },
-            {
-              "id": "401921740",
-              "date": "2026-11-11T02:00Z",
-              "firstScored": 42.0,
-              "secondScored": 40.0,
-              "firstAllowed": 54.0,
-              "secondAllowed": 44.0
-            },
-            {
-              "id": "401919040",
-              "date": "2026-11-07T02:00Z",
-              "firstScored": 31.0,
-              "secondScored": 37.0,
-              "firstAllowed": 52.0,
-              "secondAllowed": 66.0
-            },
-            {
-              "id": "401917514",
-              "date": "2026-11-05T03:00Z",
-              "firstScored": 50.0,
-              "secondScored": 46.0,
-              "firstAllowed": 53.0,
-              "secondAllowed": 42.0
-            },
-            {
-              "id": "401921423",
-              "date": "2026-11-02T14:00Z",
-              "firstScored": 55.0,
-              "secondScored": 48.0,
-              "firstAllowed": 38.0,
-              "secondAllowed": 60.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922230",
-              "fetchedAt": "2026-11-15T06:24:07.246457+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921740",
-              "fetchedAt": "2026-11-11T10:53:09.630824+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919040",
-              "fetchedAt": "2026-11-07T12:56:12.313923+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917514",
-              "fetchedAt": "2026-11-05T17:22:45.733847+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921423",
-              "fetchedAt": "2026-11-02T21:41:49.152897+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.4781420765027322,
-          "allowingShare": 0.5589041095890411,
-          "firstScoredAverage": 35.0,
-          "firstAllowedAverage": 40.8,
-          "samples": [
-            {
-              "id": "401929371",
-              "date": "2026-11-16T17:00Z",
-              "firstScored": 40.0,
-              "secondScored": 47.0,
-              "firstAllowed": 30.0,
-              "secondAllowed": 19.0
-            },
-            {
-              "id": "401921721",
-              "date": "2026-11-13T22:00Z",
-              "firstScored": 26.0,
-              "secondScored": 26.0,
-              "firstAllowed": 54.0,
-              "secondAllowed": 40.0
-            },
-            {
-              "id": "401906803",
-              "date": "2026-11-10T01:00Z",
-              "firstScored": 36.0,
-              "secondScored": 36.0,
-              "firstAllowed": 37.0,
-              "secondAllowed": 44.0
-            },
-            {
-              "id": "401929370",
-              "date": "2026-11-06T00:30Z",
-              "firstScored": 37.0,
-              "secondScored": 39.0,
-              "firstAllowed": 38.0,
-              "secondAllowed": 28.0
-            },
-            {
-              "id": "401911517",
-              "date": "2026-11-03T03:00Z",
-              "firstScored": 36.0,
-              "secondScored": 43.0,
-              "firstAllowed": 45.0,
-              "secondAllowed": 30.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929371",
-              "fetchedAt": "2026-11-16T19:33:51.216366+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921721",
-              "fetchedAt": "2026-11-14T01:26:20.879695+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906803",
-              "fetchedAt": "2026-11-10T09:07:27.908730+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929370",
-              "fetchedAt": "2026-11-06T06:38:08.427684+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911517",
-              "fetchedAt": "2026-11-03T17:00:28.001685+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 43.381106878970456,
-        "home": 40.344387152718724,
-        "homeMargin": -3.0367197262517323,
-        "total": 83.72549403168918,
-        "firstHalfPossessions": 35.82352578962601,
-        "awayEfficiency": 121.09669811320755,
-        "homeEfficiency": 112.61981132075472,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401920803",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "Wisconsin Badgers",
-      "homeName": "Auburn Tigers",
-      "awayId": "275",
-      "homeId": "2",
-      "location": "Neutral",
-      "model": {
-        "away": 64.97039999999998,
-        "home": 73.31639999999997,
-        "total": 138.28679999999997,
-        "homeMargin": 8.34599999999999,
-        "possessions": 64.19999999999999,
-        "awayEfficiency": 101.19999999999999,
-        "homeEfficiency": 114.19999999999999,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "Wisconsin",
-        "home": "Auburn"
-      },
-      "firstHalf": {
-        "away": 32.36438800152016,
-        "home": 34.22752223289314,
-        "total": 66.5919102344133,
-        "homeMargin": 1.8631342313729817,
-        "awayScoringShare": 0.4981405070850752,
-        "homeScoringShare": 0.4668467386954782,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.5184049079754601,
-          "allowingShare": 0.4745098039215686,
-          "firstScoredAverage": 42.25,
-          "firstAllowedAverage": 30.25,
-          "samples": [
-            {
-              "id": "401920896",
-              "date": "2026-11-16T01:00Z",
-              "firstScored": 38.0,
-              "secondScored": 51.0,
-              "firstAllowed": 43.0,
-              "secondAllowed": 38.0
-            },
-            {
-              "id": "401920895",
-              "date": "2026-11-11T01:30Z",
-              "firstScored": 52.0,
-              "secondScored": 37.0,
-              "firstAllowed": 20.0,
-              "secondAllowed": 22.0
-            },
-            {
-              "id": "401920894",
-              "date": "2026-11-07T00:30Z",
-              "firstScored": 35.0,
-              "secondScored": 38.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 36.0
-            },
-            {
-              "id": "401920893",
-              "date": "2026-11-03T00:30Z",
-              "firstScored": 44.0,
-              "secondScored": 31.0,
-              "firstAllowed": 30.0,
-              "secondAllowed": 38.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920896",
-              "fetchedAt": "2026-11-16T19:33:53.004836+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920895",
-              "fetchedAt": "2026-11-11T10:53:07.917026+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920894",
-              "fetchedAt": "2026-11-07T12:56:13.588574+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920893",
-              "fetchedAt": "2026-11-03T17:00:25.159221+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.45918367346938777,
-          "allowingShare": 0.4778761061946903,
-          "firstScoredAverage": 36.0,
-          "firstAllowedAverage": 32.4,
-          "samples": [
-            {
-              "id": "401920516",
-              "date": "2026-11-19T03:30Z",
-              "firstScored": 37.0,
-              "secondScored": 49.0,
-              "firstAllowed": 29.0,
-              "secondAllowed": 42.0
-            },
-            {
-              "id": "401920512",
-              "date": "2026-11-18T04:59Z",
-              "firstScored": 31.0,
-              "secondScored": 39.0,
-              "firstAllowed": 36.0,
-              "secondAllowed": 40.0
-            },
-            {
-              "id": "401909741",
-              "date": "2026-11-14T02:00Z",
-              "firstScored": 32.0,
-              "secondScored": 37.0,
-              "firstAllowed": 36.0,
-              "secondAllowed": 44.0
-            },
-            {
-              "id": "401920799",
-              "date": "2026-11-10T02:00Z",
-              "firstScored": 38.0,
-              "secondScored": 37.0,
-              "firstAllowed": 36.0,
-              "secondAllowed": 17.0
-            },
-            {
-              "id": "401920798",
-              "date": "2026-11-05T01:00Z",
-              "firstScored": 42.0,
-              "secondScored": 50.0,
-              "firstAllowed": 25.0,
-              "secondAllowed": 34.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920516",
-              "fetchedAt": "2026-11-19T20:32:00.153915+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920512",
-              "fetchedAt": "2026-11-18T08:48:51.783248+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909741",
-              "fetchedAt": "2026-11-14T17:58:14.226664+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920799",
-              "fetchedAt": "2026-11-10T09:07:28.405472+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920798",
-              "fetchedAt": "2026-11-05T17:22:44.390308+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 34.14562108539463,
-        "home": 38.443203979460016,
-        "homeMargin": 4.2975828940653855,
-        "total": 72.58882506485465,
-        "firstHalfPossessions": 33.92491709643518,
-        "awayEfficiency": 100.65056603773584,
-        "homeEfficiency": 113.31849056603772,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": true,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401911955",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "Marshall Thundering Herd",
-      "homeName": "Louisiana Ragin' Cajuns",
-      "awayId": "276",
-      "homeId": "309",
-      "location": "Home",
-      "model": {
-        "away": 68.09460000000001,
-        "home": 62.300699999999985,
-        "total": 130.3953,
-        "homeMargin": -5.793900000000029,
-        "possessions": 65.1,
-        "awayEfficiency": 104.60000000000002,
-        "homeEfficiency": 95.69999999999999,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "Marshall",
-        "home": "Louisiana"
-      },
-      "firstHalf": {
-        "away": 34.15009478580172,
-        "home": 26.004864974236966,
-        "total": 60.154959760038686,
-        "homeMargin": -8.145229811564754,
-        "awayScoringShare": 0.5015095879232966,
-        "homeScoringShare": 0.4174088730020204,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.45263157894736844,
-          "allowingShare": 0.39275766016713093,
-          "firstScoredAverage": 34.4,
-          "firstAllowedAverage": 28.2,
-          "samples": [
-            {
-              "id": "401920857",
-              "date": "2026-11-18T00:00Z",
-              "firstScored": 28.0,
-              "secondScored": 39.0,
-              "firstAllowed": 17.0,
-              "secondAllowed": 38.0
-            },
-            {
-              "id": "401920750",
-              "date": "2026-11-14T18:00Z",
-              "firstScored": 34.0,
-              "secondScored": 37.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 46.0
-            },
-            {
-              "id": "401916315",
-              "date": "2026-11-09T23:00Z",
-              "firstScored": 27.0,
-              "secondScored": 47.0,
-              "firstAllowed": 45.0,
-              "secondAllowed": 39.0
-            },
-            {
-              "id": "401920856",
-              "date": "2026-11-07T19:00Z",
-              "firstScored": 38.0,
-              "secondScored": 38.0,
-              "firstAllowed": 27.0,
-              "secondAllowed": 54.0
-            },
-            {
-              "id": "401910995",
-              "date": "2026-11-03T00:00Z",
-              "firstScored": 45.0,
-              "secondScored": 47.0,
-              "firstAllowed": 24.0,
-              "secondAllowed": 41.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920857",
-              "fetchedAt": "2026-11-18T08:48:52.157170+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920750",
-              "fetchedAt": "2026-11-15T06:24:07.367939+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401916315",
-              "fetchedAt": "2026-11-10T09:07:27.423364+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920856",
-              "fetchedAt": "2026-11-08T10:15:39.816581+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910995",
-              "fetchedAt": "2026-11-03T17:00:24.295192+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.44206008583690987,
-          "allowingShare": 0.5503875968992248,
-          "firstScoredAverage": 25.75,
-          "firstAllowedAverage": 35.5,
-          "samples": [
-            {
-              "id": "401921064",
-              "date": "2026-11-19T03:00Z",
-              "firstScored": 20.0,
-              "secondScored": 36.0,
-              "firstAllowed": 45.0,
-              "secondAllowed": 32.0
-            },
-            {
-              "id": "401929455",
-              "date": "2026-11-10T01:00Z",
-              "firstScored": 26.0,
-              "secondScored": 30.0,
-              "firstAllowed": 15.0,
-              "secondAllowed": 24.0
-            },
-            {
-              "id": "401925097",
-              "date": "2026-11-07T01:00Z",
-              "firstScored": 28.0,
-              "secondScored": 32.0,
-              "firstAllowed": 36.0,
-              "secondAllowed": 31.0
-            },
-            {
-              "id": "401910993",
-              "date": "2026-11-03T01:00Z",
-              "firstScored": 29.0,
-              "secondScored": 32.0,
-              "firstAllowed": 46.0,
-              "secondAllowed": 29.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921064",
-              "fetchedAt": "2026-11-19T20:32:04.002817+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929455",
-              "fetchedAt": "2026-11-10T09:07:33.120693+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925097",
-              "fetchedAt": "2026-11-07T12:56:14.253654+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910993",
-              "fetchedAt": "2026-11-03T17:00:32.276363+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 35.66923795740584,
-        "home": 32.70302457498005,
-        "homeMargin": -2.966213382425792,
-        "total": 68.37226253238589,
-        "firstHalfPossessions": 34.105131578693545,
-        "awayEfficiency": 104.58613207547171,
-        "homeEfficiency": 95.88886792452831,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401911951",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "App State Mountaineers",
-      "homeName": "Louisiana Tech Bulldogs",
-      "awayId": "2026",
-      "homeId": "2348",
-      "location": "Home",
-      "model": {
-        "away": 64.00650000000002,
-        "home": 61.72270000000001,
-        "total": 125.72920000000002,
-        "homeMargin": -2.2838000000000065,
-        "possessions": 60.10000000000002,
-        "awayEfficiency": 106.5,
-        "homeEfficiency": 102.69999999999999,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "Appalachian St.",
-        "home": "Louisiana Tech"
-      },
-      "firstHalf": {
-        "away": 32.02001294194675,
-        "home": 27.511497361271573,
-        "total": 59.531510303218326,
-        "homeMargin": -4.50851558067518,
-        "awayScoringShare": 0.500261894369271,
-        "homeScoringShare": 0.4457273800606838,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.5448275862068965,
-          "allowingShare": 0.43612334801762115,
-          "firstScoredAverage": 39.5,
-          "firstAllowedAverage": 24.75,
-          "samples": [
-            {
-              "id": "401925820",
-              "date": "2026-11-14T00:00Z",
-              "firstScored": 28.0,
-              "secondScored": 38.0,
-              "firstAllowed": 25.0,
-              "secondAllowed": 35.0
-            },
-            {
-              "id": "401920799",
-              "date": "2026-11-10T02:00Z",
-              "firstScored": 36.0,
-              "secondScored": 17.0,
-              "firstAllowed": 38.0,
-              "secondAllowed": 37.0
-            },
-            {
-              "id": "401929438",
-              "date": "2026-11-05T00:30Z",
-              "firstScored": 51.0,
-              "secondScored": 57.0,
-              "firstAllowed": 15.0,
-              "secondAllowed": 28.0
-            },
-            {
-              "id": "401921422",
-              "date": "2026-11-02T11:00Z",
-              "firstScored": 43.0,
-              "secondScored": 20.0,
-              "firstAllowed": 21.0,
-              "secondAllowed": 28.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925820",
-              "fetchedAt": "2026-11-14T17:58:16.810974+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920799",
-              "fetchedAt": "2026-11-10T09:07:28.405472+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929438",
-              "fetchedAt": "2026-11-05T17:22:44.481340+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921422",
-              "fetchedAt": "2026-11-02T21:41:46.789440+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.4553314121037464,
-          "allowingShare": 0.45569620253164556,
-          "firstScoredAverage": 31.6,
-          "firstAllowedAverage": 28.8,
-          "samples": [
-            {
-              "id": "401926781",
-              "date": "2026-11-18T00:30Z",
-              "firstScored": 26.0,
-              "secondScored": 42.0,
-              "firstAllowed": 29.0,
-              "secondAllowed": 34.0
-            },
-            {
-              "id": "401925063",
-              "date": "2026-11-15T01:00Z",
-              "firstScored": 33.0,
-              "secondScored": 35.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 43.0
-            },
-            {
-              "id": "401921810",
-              "date": "2026-11-10T01:00Z",
-              "firstScored": 20.0,
-              "secondScored": 30.0,
-              "firstAllowed": 47.0,
-              "secondAllowed": 43.0
-            },
-            {
-              "id": "401928467",
-              "date": "2026-11-06T00:30Z",
-              "firstScored": 38.0,
-              "secondScored": 38.0,
-              "firstAllowed": 8.0,
-              "secondAllowed": 9.0
-            },
-            {
-              "id": "401911000",
-              "date": "2026-11-03T00:30Z",
-              "firstScored": 41.0,
-              "secondScored": 44.0,
-              "firstAllowed": 32.0,
-              "secondAllowed": 43.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926781",
-              "fetchedAt": "2026-11-18T08:48:52.951637+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925063",
-              "fetchedAt": "2026-11-15T06:24:05.471821+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921810",
-              "fetchedAt": "2026-11-10T09:07:30.300058+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928467",
-              "fetchedAt": "2026-11-06T06:38:07.673756+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911000",
-              "fetchedAt": "2026-11-03T17:00:26.339057+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 35.030996765775654,
-        "home": 33.785502350213115,
-        "homeMargin": -1.2454944155625398,
-        "total": 68.81649911598876,
-        "firstHalfPossessions": 32.89540241431924,
-        "awayEfficiency": 106.49207547169812,
-        "homeEfficiency": 102.70584905660377,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401911827",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "Western Carolina Catamounts",
-      "homeName": "Furman Paladins",
-      "awayId": "2717",
-      "homeId": "231",
-      "location": "Home",
-      "model": {
-        "away": 70.71709999999999,
-        "home": 74.6638,
-        "total": 145.3809,
-        "homeMargin": 3.946700000000007,
-        "possessions": 64.69999999999999,
-        "awayEfficiency": 109.30000000000001,
-        "homeEfficiency": 115.4,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "Western Carolina",
-        "home": "Furman"
-      },
-      "firstHalf": {
-        "away": 33.73569638782078,
-        "home": 35.451952624884015,
-        "total": 69.1876490127048,
-        "homeMargin": 1.7162562370632344,
-        "awayScoringShare": 0.4770514682844854,
-        "homeScoringShare": 0.47482116668163177,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.5059101654846335,
-          "allowingShare": 0.4573643410852713,
-          "firstScoredAverage": 42.8,
-          "firstAllowedAverage": 35.4,
-          "samples": [
-            {
-              "id": "401902279",
-              "date": "2026-11-18T00:00Z",
-              "firstScored": 27.0,
-              "secondScored": 37.0,
-              "firstAllowed": 41.0,
-              "secondAllowed": 48.0
-            },
-            {
-              "id": "401920705",
-              "date": "2026-11-15T00:00Z",
-              "firstScored": 38.0,
-              "secondScored": 30.0,
-              "firstAllowed": 30.0,
-              "secondAllowed": 45.0
-            },
-            {
-              "id": "401926206",
-              "date": "2026-11-11T23:00Z",
-              "firstScored": 75.0,
-              "secondScored": 61.0,
-              "firstAllowed": 27.0,
-              "secondAllowed": 41.0
-            },
-            {
-              "id": "401922291",
-              "date": "2026-11-07T22:30Z",
-              "firstScored": 44.0,
-              "secondScored": 39.0,
-              "firstAllowed": 40.0,
-              "secondAllowed": 35.0
-            },
-            {
-              "id": "401913099",
-              "date": "2026-11-03T00:00Z",
-              "firstScored": 30.0,
-              "secondScored": 42.0,
-              "firstAllowed": 39.0,
-              "secondAllowed": 41.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902279",
-              "fetchedAt": "2026-11-18T08:48:51.636956+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920705",
-              "fetchedAt": "2026-11-15T06:24:07.132132+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926206",
-              "fetchedAt": "2026-11-12T02:15:03.665703+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922291",
-              "fetchedAt": "2026-11-08T10:15:38.259533+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401913099",
-              "fetchedAt": "2026-11-03T17:00:22.831100+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 6,
-          "scoringShare": 0.4922779922779923,
-          "allowingShare": 0.44819277108433736,
-          "firstScoredAverage": 42.5,
-          "firstAllowedAverage": 31.0,
-          "samples": [
-            {
-              "id": "401922055",
-              "date": "2026-11-19T00:00Z",
-              "firstScored": 37.0,
-              "secondScored": 41.0,
-              "firstAllowed": 43.0,
-              "secondAllowed": 28.0
-            },
-            {
-              "id": "401920760",
-              "date": "2026-11-15T01:30Z",
-              "firstScored": 33.0,
-              "secondScored": 29.0,
-              "firstAllowed": 30.0,
-              "secondAllowed": 42.0
-            },
-            {
-              "id": "401921286",
-              "date": "2026-11-12T00:00Z",
-              "firstScored": 42.0,
-              "secondScored": 38.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 39.0
-            },
-            {
-              "id": "401926112",
-              "date": "2026-11-07T22:00Z",
-              "firstScored": 44.0,
-              "secondScored": 54.0,
-              "firstAllowed": 31.0,
-              "secondAllowed": 52.0
-            },
-            {
-              "id": "401926111",
-              "date": "2026-11-05T00:30Z",
-              "firstScored": 60.0,
-              "secondScored": 61.0,
-              "firstAllowed": 26.0,
-              "secondAllowed": 26.0
-            },
-            {
-              "id": "401921424",
-              "date": "2026-11-03T01:00Z",
-              "firstScored": 39.0,
-              "secondScored": 40.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 42.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922055",
-              "fetchedAt": "2026-11-19T02:32:29.840465+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920760",
-              "fetchedAt": "2026-11-15T06:24:04.325453+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921286",
-              "fetchedAt": "2026-11-12T02:14:59.343347+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926112",
-              "fetchedAt": "2026-11-08T10:15:37.561372+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926111",
-              "fetchedAt": "2026-11-05T17:22:45.702740+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921424",
-              "fetchedAt": "2026-11-03T17:00:24.143796+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 37.21442758269654,
-        "home": 39.36093199184857,
-        "homeMargin": 2.14650440915203,
-        "total": 76.5753595745451,
-        "firstHalfPossessions": 34.04702630186666,
-        "awayEfficiency": 109.30301886792452,
-        "homeEfficiency": 115.60754716981134,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
-    },
-    {
-      "id": "401911826",
-      "date": "2026-12-19T21:00Z",
-      "awayName": "UNC Greensboro Spartans",
-      "homeName": "East Tennessee State Buccaneers",
-      "awayId": "2430",
-      "homeId": "2193",
-      "location": "Home",
-      "model": {
-        "away": 66.45089999999999,
-        "home": 70.58479999999999,
-        "total": 137.03569999999996,
-        "homeMargin": 4.133899999999997,
-        "possessions": 61.69999999999999,
-        "awayEfficiency": 107.69999999999999,
-        "homeEfficiency": 114.4,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
-      "matchedTeams": {
-        "away": "UNC Greensboro",
-        "home": "East Tennessee St."
-      },
-      "firstHalf": {
-        "away": 30.97261960875768,
-        "home": 32.922674067672965,
-        "total": 63.89529367643064,
-        "homeMargin": 1.950054458915286,
-        "awayScoringShare": 0.4660978197249049,
-        "homeScoringShare": 0.466427248751473,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 5,
-          "scoringShare": 0.472636815920398,
-          "allowingShare": 0.49859154929577465,
-          "firstScoredAverage": 38.0,
-          "firstAllowedAverage": 35.4,
-          "samples": [
-            {
-              "id": "401911393",
-              "date": "2026-11-19T01:00Z",
-              "firstScored": 43.0,
-              "secondScored": 35.0,
-              "firstAllowed": 36.0,
-              "secondAllowed": 36.0
-            },
-            {
-              "id": "401926182",
-              "date": "2026-11-12T00:00Z",
-              "firstScored": 46.0,
-              "secondScored": 45.0,
-              "firstAllowed": 48.0,
-              "secondAllowed": 36.0
-            },
-            {
-              "id": "401926181",
-              "date": "2026-11-10T00:00Z",
-              "firstScored": 32.0,
-              "secondScored": 40.0,
-              "firstAllowed": 33.0,
-              "secondAllowed": 49.0
-            },
-            {
-              "id": "401921140",
-              "date": "2026-11-07T00:00Z",
-              "firstScored": 22.0,
-              "secondScored": 43.0,
-              "firstAllowed": 39.0,
-              "secondAllowed": 35.0
-            },
-            {
-              "id": "401926180",
-              "date": "2026-11-04T00:00Z",
-              "firstScored": 47.0,
-              "secondScored": 49.0,
-              "firstAllowed": 21.0,
-              "secondAllowed": 22.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911393",
-              "fetchedAt": "2026-11-19T20:32:01.459601+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926182",
-              "fetchedAt": "2026-11-12T19:52:33.395917+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926181",
-              "fetchedAt": "2026-11-10T09:07:31.078305+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921140",
-              "fetchedAt": "2026-11-07T12:56:10.831684+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926180",
-              "fetchedAt": "2026-11-04T06:13:26.785570+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.4342629482071713,
-          "allowingShare": 0.45955882352941174,
-          "firstScoredAverage": 27.25,
-          "firstAllowedAverage": 31.25,
-          "samples": [
-            {
-              "id": "401920857",
-              "date": "2026-11-18T00:00Z",
-              "firstScored": 17.0,
-              "secondScored": 38.0,
-              "firstAllowed": 28.0,
-              "secondAllowed": 39.0
-            },
-            {
-              "id": "401920740",
-              "date": "2026-11-12T00:00Z",
-              "firstScored": 25.0,
-              "secondScored": 43.0,
-              "firstAllowed": 25.0,
-              "secondAllowed": 28.0
-            },
-            {
-              "id": "401918956",
-              "date": "2026-11-07T00:00Z",
-              "firstScored": 36.0,
-              "secondScored": 27.0,
-              "firstAllowed": 35.0,
-              "secondAllowed": 42.0
-            },
-            {
-              "id": "401921731",
-              "date": "2026-11-03T03:00Z",
-              "firstScored": 31.0,
-              "secondScored": 34.0,
-              "firstAllowed": 37.0,
-              "secondAllowed": 38.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920857",
-              "fetchedAt": "2026-11-18T08:48:52.157170+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920740",
-              "fetchedAt": "2026-11-12T02:15:00.499805+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918956",
-              "fetchedAt": "2026-11-07T12:56:09.672487+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921731",
-              "fetchedAt": "2026-11-03T17:00:25.258524+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 35.83321868647807,
-        "home": 38.079116792894965,
-        "homeMargin": 2.2458981064168952,
-        "total": 73.91233547937304,
-        "firstHalfPossessions": 33.29816060985952,
-        "awayEfficiency": 107.61320754716981,
-        "homeEfficiency": 114.35801886792453,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T21:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
           "earlyPaceCorrectionCalibrated": false,
           "uncertaintyCalibrated": false
         },
@@ -9741,196 +8658,19 @@
       }
     },
     {
-      "id": "401911056",
-      "date": "2026-12-19T19:00Z",
-      "awayName": "Bowling Green Falcons",
-      "homeName": "Akron Zips",
-      "awayId": "189",
-      "homeId": "2006",
+      "id": "401924748",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "St. Joseph's Brooklyn Bears",
+      "homeName": "Yale Bulldogs",
+      "awayId": "2990",
+      "homeId": "43",
       "location": "Home",
-      "model": {
-        "away": 67.34700000000001,
-        "home": 72.45,
-        "total": 139.79700000000003,
-        "homeMargin": 5.102999999999994,
-        "possessions": 63.0,
-        "awayEfficiency": 106.9,
-        "homeEfficiency": 115.0,
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "kenpom-additive-efficiency-v1"
-      },
+      "model": null,
       "matchedTeams": {
-        "away": "Bowling Green",
-        "home": "Akron"
+        "away": null,
+        "home": "Yale"
       },
-      "firstHalf": {
-        "away": 31.180772152927066,
-        "home": 35.64929851315288,
-        "total": 66.83007066607995,
-        "homeMargin": 4.4685263602258125,
-        "awayScoringShare": 0.46298680197970304,
-        "homeScoringShare": 0.49205380970535373,
-        "modelVersion": "first-half-timing-v1",
-        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
-        "awayProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.44879518072289154,
-          "allowingShare": 0.4459016393442623,
-          "firstScoredAverage": 37.25,
-          "firstAllowedAverage": 34.0,
-          "samples": [
-            {
-              "id": "401911018",
-              "date": "2026-11-18T00:00Z",
-              "firstScored": 27.0,
-              "secondScored": 46.0,
-              "firstAllowed": 34.0,
-              "secondAllowed": 43.0
-            },
-            {
-              "id": "401911013",
-              "date": "2026-11-13T00:00Z",
-              "firstScored": 44.0,
-              "secondScored": 44.0,
-              "firstAllowed": 31.0,
-              "secondAllowed": 45.0
-            },
-            {
-              "id": "401911010",
-              "date": "2026-11-10T00:00Z",
-              "firstScored": 44.0,
-              "secondScored": 51.0,
-              "firstAllowed": 37.0,
-              "secondAllowed": 42.0
-            },
-            {
-              "id": "401910994",
-              "date": "2026-11-02T23:00Z",
-              "firstScored": 34.0,
-              "secondScored": 42.0,
-              "firstAllowed": 34.0,
-              "secondAllowed": 39.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911018",
-              "fetchedAt": "2026-11-18T08:48:50.898576+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911013",
-              "fetchedAt": "2026-11-13T10:55:00.378405+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911010",
-              "fetchedAt": "2026-11-10T09:07:27.417981+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910994",
-              "fetchedAt": "2026-11-03T17:00:25.808240+00:00"
-            }
-          ],
-          "priorSeason": false
-        },
-        "homeProfile": {
-          "season": 2027,
-          "games": 4,
-          "scoringShare": 0.5382059800664452,
-          "allowingShare": 0.47717842323651455,
-          "firstScoredAverage": 40.5,
-          "firstAllowedAverage": 28.75,
-          "samples": [
-            {
-              "id": "401924941",
-              "date": "2026-11-18T00:00Z",
-              "firstScored": 18.0,
-              "secondScored": 31.0,
-              "firstAllowed": 33.0,
-              "secondAllowed": 20.0
-            },
-            {
-              "id": "401919004",
-              "date": "2026-11-14T17:00Z",
-              "firstScored": 36.0,
-              "secondScored": 29.0,
-              "firstAllowed": 26.0,
-              "secondAllowed": 37.0
-            },
-            {
-              "id": "401928833",
-              "date": "2026-11-10T00:00Z",
-              "firstScored": 62.0,
-              "secondScored": 50.0,
-              "firstAllowed": 27.0,
-              "secondAllowed": 37.0
-            },
-            {
-              "id": "401910993",
-              "date": "2026-11-03T01:00Z",
-              "firstScored": 46.0,
-              "secondScored": 29.0,
-              "firstAllowed": 29.0,
-              "secondAllowed": 32.0
-            }
-          ],
-          "sources": [
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924941",
-              "fetchedAt": "2026-11-18T08:48:51.004251+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919004",
-              "fetchedAt": "2026-11-15T06:24:04.094861+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928833",
-              "fetchedAt": "2026-11-10T09:07:27.656044+00:00"
-            },
-            {
-              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910993",
-              "fetchedAt": "2026-11-03T17:00:32.276363+00:00"
-            }
-          ],
-          "priorSeason": false
-        }
-      },
-      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
-      "independentFirstHalf": {
-        "modelVersion": "independent-1h-efficiency-v1",
-        "away": 35.89459682202908,
-        "home": 38.71135203393804,
-        "homeMargin": 2.816755211908962,
-        "total": 74.60594885596711,
-        "firstHalfPossessions": 33.623429331345726,
-        "awayEfficiency": 106.75471698113208,
-        "homeEfficiency": 115.13207547169812,
-        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
-        "tipoffAt": "2026-12-19T19:00Z",
-        "assumptions": {
-          "nationalEfficiency": 106.0,
-          "tempoMethod": "geometric",
-          "firstHalfPaceFactor": 0.5,
-          "homeAdvantageFullGame": 0.0,
-          "neutral": false,
-          "earlyPaceCorrectionCalibrated": false,
-          "uncertaintyCalibrated": false
-        },
-        "firstTenMinutes": null,
-        "coverProbability": null,
-        "status": "BASELINE_UNCALIBRATED"
-      },
-      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
-      "usingFrozenPregame": true,
-      "frozenConfig": {
-        "season": 2027,
-        "nationalEfficiency": 106.0,
-        "nationalTempo": 71.5,
-        "baselineAsOf": "2026-11-01",
-        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
-        "homeAdvantagePoints": 0.0,
-        "modelVersion": "additive-matchup-v1"
-      }
+      "error": "Game started before a pregame projection was saved."
     },
     {
       "id": "401923320",
@@ -10137,6 +8877,1266 @@
       }
     },
     {
+      "id": "401922237",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "Queens University Royals",
+      "homeName": "North Alabama Lions",
+      "awayId": "2511",
+      "homeId": "2453",
+      "location": "Home",
+      "model": {
+        "away": 86.59080000000002,
+        "home": 81.06220000000002,
+        "total": 167.65300000000002,
+        "homeMargin": -5.528599999999997,
+        "possessions": 71.80000000000001,
+        "awayEfficiency": 120.6,
+        "homeEfficiency": 112.9,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Queens",
+        "home": "North Alabama"
+      },
+      "firstHalf": {
+        "away": 45.94275187419375,
+        "home": 38.55301892771834,
+        "total": 84.4957708019121,
+        "homeMargin": -7.389732946475412,
+        "awayScoringShare": 0.5305731310277044,
+        "homeScoringShare": 0.47559798435915057,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.5022421524663677,
+          "allowingShare": 0.47305389221556887,
+          "firstScoredAverage": 44.8,
+          "firstAllowedAverage": 47.4,
+          "samples": [
+            {
+              "id": "401922230",
+              "date": "2026-11-14T19:00Z",
+              "firstScored": 46.0,
+              "secondScored": 51.0,
+              "firstAllowed": 40.0,
+              "secondAllowed": 52.0
+            },
+            {
+              "id": "401921740",
+              "date": "2026-11-11T02:00Z",
+              "firstScored": 42.0,
+              "secondScored": 40.0,
+              "firstAllowed": 54.0,
+              "secondAllowed": 44.0
+            },
+            {
+              "id": "401919040",
+              "date": "2026-11-07T02:00Z",
+              "firstScored": 31.0,
+              "secondScored": 37.0,
+              "firstAllowed": 52.0,
+              "secondAllowed": 66.0
+            },
+            {
+              "id": "401917514",
+              "date": "2026-11-05T03:00Z",
+              "firstScored": 50.0,
+              "secondScored": 46.0,
+              "firstAllowed": 53.0,
+              "secondAllowed": 42.0
+            },
+            {
+              "id": "401921423",
+              "date": "2026-11-02T14:00Z",
+              "firstScored": 55.0,
+              "secondScored": 48.0,
+              "firstAllowed": 38.0,
+              "secondAllowed": 60.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922230",
+              "fetchedAt": "2026-11-15T06:24:07.246457+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921740",
+              "fetchedAt": "2026-11-11T10:53:09.630824+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919040",
+              "fetchedAt": "2026-11-07T12:56:12.313923+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917514",
+              "fetchedAt": "2026-11-05T17:22:45.733847+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921423",
+              "fetchedAt": "2026-11-02T21:41:49.152897+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.4781420765027322,
+          "allowingShare": 0.5589041095890411,
+          "firstScoredAverage": 35.0,
+          "firstAllowedAverage": 40.8,
+          "samples": [
+            {
+              "id": "401929371",
+              "date": "2026-11-16T17:00Z",
+              "firstScored": 40.0,
+              "secondScored": 47.0,
+              "firstAllowed": 30.0,
+              "secondAllowed": 19.0
+            },
+            {
+              "id": "401921721",
+              "date": "2026-11-13T22:00Z",
+              "firstScored": 26.0,
+              "secondScored": 26.0,
+              "firstAllowed": 54.0,
+              "secondAllowed": 40.0
+            },
+            {
+              "id": "401906803",
+              "date": "2026-11-10T01:00Z",
+              "firstScored": 36.0,
+              "secondScored": 36.0,
+              "firstAllowed": 37.0,
+              "secondAllowed": 44.0
+            },
+            {
+              "id": "401929370",
+              "date": "2026-11-06T00:30Z",
+              "firstScored": 37.0,
+              "secondScored": 39.0,
+              "firstAllowed": 38.0,
+              "secondAllowed": 28.0
+            },
+            {
+              "id": "401911517",
+              "date": "2026-11-03T03:00Z",
+              "firstScored": 36.0,
+              "secondScored": 43.0,
+              "firstAllowed": 45.0,
+              "secondAllowed": 30.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929371",
+              "fetchedAt": "2026-11-16T19:33:51.216366+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921721",
+              "fetchedAt": "2026-11-14T01:26:20.879695+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906803",
+              "fetchedAt": "2026-11-10T09:07:27.908730+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929370",
+              "fetchedAt": "2026-11-06T06:38:08.427684+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911517",
+              "fetchedAt": "2026-11-03T17:00:28.001685+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 43.381106878970456,
+        "home": 40.344387152718724,
+        "homeMargin": -3.0367197262517323,
+        "total": 83.72549403168918,
+        "firstHalfPossessions": 35.82352578962601,
+        "awayEfficiency": 121.09669811320755,
+        "homeEfficiency": 112.61981132075472,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401920803",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "Wisconsin Badgers",
+      "homeName": "Auburn Tigers",
+      "awayId": "275",
+      "homeId": "2",
+      "location": "Neutral",
+      "model": {
+        "away": 64.97039999999998,
+        "home": 73.31639999999997,
+        "total": 138.28679999999997,
+        "homeMargin": 8.34599999999999,
+        "possessions": 64.19999999999999,
+        "awayEfficiency": 101.19999999999999,
+        "homeEfficiency": 114.19999999999999,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Wisconsin",
+        "home": "Auburn"
+      },
+      "firstHalf": {
+        "away": 32.36438800152016,
+        "home": 34.22752223289314,
+        "total": 66.5919102344133,
+        "homeMargin": 1.8631342313729817,
+        "awayScoringShare": 0.4981405070850752,
+        "homeScoringShare": 0.4668467386954782,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.5184049079754601,
+          "allowingShare": 0.4745098039215686,
+          "firstScoredAverage": 42.25,
+          "firstAllowedAverage": 30.25,
+          "samples": [
+            {
+              "id": "401920896",
+              "date": "2026-11-16T01:00Z",
+              "firstScored": 38.0,
+              "secondScored": 51.0,
+              "firstAllowed": 43.0,
+              "secondAllowed": 38.0
+            },
+            {
+              "id": "401920895",
+              "date": "2026-11-11T01:30Z",
+              "firstScored": 52.0,
+              "secondScored": 37.0,
+              "firstAllowed": 20.0,
+              "secondAllowed": 22.0
+            },
+            {
+              "id": "401920894",
+              "date": "2026-11-07T00:30Z",
+              "firstScored": 35.0,
+              "secondScored": 38.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 36.0
+            },
+            {
+              "id": "401920893",
+              "date": "2026-11-03T00:30Z",
+              "firstScored": 44.0,
+              "secondScored": 31.0,
+              "firstAllowed": 30.0,
+              "secondAllowed": 38.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920896",
+              "fetchedAt": "2026-11-16T19:33:53.004836+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920895",
+              "fetchedAt": "2026-11-11T10:53:07.917026+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920894",
+              "fetchedAt": "2026-11-07T12:56:13.588574+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920893",
+              "fetchedAt": "2026-11-03T17:00:25.159221+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.45918367346938777,
+          "allowingShare": 0.4778761061946903,
+          "firstScoredAverage": 36.0,
+          "firstAllowedAverage": 32.4,
+          "samples": [
+            {
+              "id": "401920516",
+              "date": "2026-11-19T03:30Z",
+              "firstScored": 37.0,
+              "secondScored": 49.0,
+              "firstAllowed": 29.0,
+              "secondAllowed": 42.0
+            },
+            {
+              "id": "401920512",
+              "date": "2026-11-18T04:59Z",
+              "firstScored": 31.0,
+              "secondScored": 39.0,
+              "firstAllowed": 36.0,
+              "secondAllowed": 40.0
+            },
+            {
+              "id": "401909741",
+              "date": "2026-11-14T02:00Z",
+              "firstScored": 32.0,
+              "secondScored": 37.0,
+              "firstAllowed": 36.0,
+              "secondAllowed": 44.0
+            },
+            {
+              "id": "401920799",
+              "date": "2026-11-10T02:00Z",
+              "firstScored": 38.0,
+              "secondScored": 37.0,
+              "firstAllowed": 36.0,
+              "secondAllowed": 17.0
+            },
+            {
+              "id": "401920798",
+              "date": "2026-11-05T01:00Z",
+              "firstScored": 42.0,
+              "secondScored": 50.0,
+              "firstAllowed": 25.0,
+              "secondAllowed": 34.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920516",
+              "fetchedAt": "2026-11-19T20:32:00.153915+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920512",
+              "fetchedAt": "2026-11-18T08:48:51.783248+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909741",
+              "fetchedAt": "2026-11-14T17:58:14.226664+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920799",
+              "fetchedAt": "2026-11-10T09:07:28.405472+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920798",
+              "fetchedAt": "2026-11-05T17:22:44.390308+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 34.14562108539463,
+        "home": 38.443203979460016,
+        "homeMargin": 4.2975828940653855,
+        "total": 72.58882506485465,
+        "firstHalfPossessions": 33.92491709643518,
+        "awayEfficiency": 100.65056603773584,
+        "homeEfficiency": 113.31849056603772,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": true,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401911955",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "Marshall Thundering Herd",
+      "homeName": "Louisiana Ragin' Cajuns",
+      "awayId": "276",
+      "homeId": "309",
+      "location": "Home",
+      "model": {
+        "away": 68.09460000000001,
+        "home": 62.300699999999985,
+        "total": 130.3953,
+        "homeMargin": -5.793900000000029,
+        "possessions": 65.1,
+        "awayEfficiency": 104.60000000000002,
+        "homeEfficiency": 95.69999999999999,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Marshall",
+        "home": "Louisiana"
+      },
+      "firstHalf": {
+        "away": 34.15009478580172,
+        "home": 26.004864974236966,
+        "total": 60.154959760038686,
+        "homeMargin": -8.145229811564754,
+        "awayScoringShare": 0.5015095879232966,
+        "homeScoringShare": 0.4174088730020204,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.45263157894736844,
+          "allowingShare": 0.39275766016713093,
+          "firstScoredAverage": 34.4,
+          "firstAllowedAverage": 28.2,
+          "samples": [
+            {
+              "id": "401920857",
+              "date": "2026-11-18T00:00Z",
+              "firstScored": 28.0,
+              "secondScored": 39.0,
+              "firstAllowed": 17.0,
+              "secondAllowed": 38.0
+            },
+            {
+              "id": "401920750",
+              "date": "2026-11-14T18:00Z",
+              "firstScored": 34.0,
+              "secondScored": 37.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 46.0
+            },
+            {
+              "id": "401916315",
+              "date": "2026-11-09T23:00Z",
+              "firstScored": 27.0,
+              "secondScored": 47.0,
+              "firstAllowed": 45.0,
+              "secondAllowed": 39.0
+            },
+            {
+              "id": "401920856",
+              "date": "2026-11-07T19:00Z",
+              "firstScored": 38.0,
+              "secondScored": 38.0,
+              "firstAllowed": 27.0,
+              "secondAllowed": 54.0
+            },
+            {
+              "id": "401910995",
+              "date": "2026-11-03T00:00Z",
+              "firstScored": 45.0,
+              "secondScored": 47.0,
+              "firstAllowed": 24.0,
+              "secondAllowed": 41.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920857",
+              "fetchedAt": "2026-11-18T08:48:52.157170+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920750",
+              "fetchedAt": "2026-11-15T06:24:07.367939+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401916315",
+              "fetchedAt": "2026-11-10T09:07:27.423364+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920856",
+              "fetchedAt": "2026-11-08T10:15:39.816581+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910995",
+              "fetchedAt": "2026-11-03T17:00:24.295192+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.44206008583690987,
+          "allowingShare": 0.5503875968992248,
+          "firstScoredAverage": 25.75,
+          "firstAllowedAverage": 35.5,
+          "samples": [
+            {
+              "id": "401921064",
+              "date": "2026-11-19T03:00Z",
+              "firstScored": 20.0,
+              "secondScored": 36.0,
+              "firstAllowed": 45.0,
+              "secondAllowed": 32.0
+            },
+            {
+              "id": "401929455",
+              "date": "2026-11-10T01:00Z",
+              "firstScored": 26.0,
+              "secondScored": 30.0,
+              "firstAllowed": 15.0,
+              "secondAllowed": 24.0
+            },
+            {
+              "id": "401925097",
+              "date": "2026-11-07T01:00Z",
+              "firstScored": 28.0,
+              "secondScored": 32.0,
+              "firstAllowed": 36.0,
+              "secondAllowed": 31.0
+            },
+            {
+              "id": "401910993",
+              "date": "2026-11-03T01:00Z",
+              "firstScored": 29.0,
+              "secondScored": 32.0,
+              "firstAllowed": 46.0,
+              "secondAllowed": 29.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921064",
+              "fetchedAt": "2026-11-19T20:32:04.002817+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929455",
+              "fetchedAt": "2026-11-10T09:07:33.120693+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925097",
+              "fetchedAt": "2026-11-07T12:56:14.253654+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401910993",
+              "fetchedAt": "2026-11-03T17:00:32.276363+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 35.66923795740584,
+        "home": 32.70302457498005,
+        "homeMargin": -2.966213382425792,
+        "total": 68.37226253238589,
+        "firstHalfPossessions": 34.105131578693545,
+        "awayEfficiency": 104.58613207547171,
+        "homeEfficiency": 95.88886792452831,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401911951",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "App State Mountaineers",
+      "homeName": "Louisiana Tech Bulldogs",
+      "awayId": "2026",
+      "homeId": "2348",
+      "location": "Home",
+      "model": {
+        "away": 64.00650000000002,
+        "home": 61.72270000000001,
+        "total": 125.72920000000002,
+        "homeMargin": -2.2838000000000065,
+        "possessions": 60.10000000000002,
+        "awayEfficiency": 106.5,
+        "homeEfficiency": 102.69999999999999,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Appalachian St.",
+        "home": "Louisiana Tech"
+      },
+      "firstHalf": {
+        "away": 32.02001294194675,
+        "home": 27.511497361271573,
+        "total": 59.531510303218326,
+        "homeMargin": -4.50851558067518,
+        "awayScoringShare": 0.500261894369271,
+        "homeScoringShare": 0.4457273800606838,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.5448275862068965,
+          "allowingShare": 0.43612334801762115,
+          "firstScoredAverage": 39.5,
+          "firstAllowedAverage": 24.75,
+          "samples": [
+            {
+              "id": "401925820",
+              "date": "2026-11-14T00:00Z",
+              "firstScored": 28.0,
+              "secondScored": 38.0,
+              "firstAllowed": 25.0,
+              "secondAllowed": 35.0
+            },
+            {
+              "id": "401920799",
+              "date": "2026-11-10T02:00Z",
+              "firstScored": 36.0,
+              "secondScored": 17.0,
+              "firstAllowed": 38.0,
+              "secondAllowed": 37.0
+            },
+            {
+              "id": "401929438",
+              "date": "2026-11-05T00:30Z",
+              "firstScored": 51.0,
+              "secondScored": 57.0,
+              "firstAllowed": 15.0,
+              "secondAllowed": 28.0
+            },
+            {
+              "id": "401921422",
+              "date": "2026-11-02T11:00Z",
+              "firstScored": 43.0,
+              "secondScored": 20.0,
+              "firstAllowed": 21.0,
+              "secondAllowed": 28.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925820",
+              "fetchedAt": "2026-11-14T17:58:16.810974+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920799",
+              "fetchedAt": "2026-11-10T09:07:28.405472+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929438",
+              "fetchedAt": "2026-11-05T17:22:44.481340+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921422",
+              "fetchedAt": "2026-11-02T21:41:46.789440+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.4553314121037464,
+          "allowingShare": 0.45569620253164556,
+          "firstScoredAverage": 31.6,
+          "firstAllowedAverage": 28.8,
+          "samples": [
+            {
+              "id": "401926781",
+              "date": "2026-11-18T00:30Z",
+              "firstScored": 26.0,
+              "secondScored": 42.0,
+              "firstAllowed": 29.0,
+              "secondAllowed": 34.0
+            },
+            {
+              "id": "401925063",
+              "date": "2026-11-15T01:00Z",
+              "firstScored": 33.0,
+              "secondScored": 35.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 43.0
+            },
+            {
+              "id": "401921810",
+              "date": "2026-11-10T01:00Z",
+              "firstScored": 20.0,
+              "secondScored": 30.0,
+              "firstAllowed": 47.0,
+              "secondAllowed": 43.0
+            },
+            {
+              "id": "401928467",
+              "date": "2026-11-06T00:30Z",
+              "firstScored": 38.0,
+              "secondScored": 38.0,
+              "firstAllowed": 8.0,
+              "secondAllowed": 9.0
+            },
+            {
+              "id": "401911000",
+              "date": "2026-11-03T00:30Z",
+              "firstScored": 41.0,
+              "secondScored": 44.0,
+              "firstAllowed": 32.0,
+              "secondAllowed": 43.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926781",
+              "fetchedAt": "2026-11-18T08:48:52.951637+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925063",
+              "fetchedAt": "2026-11-15T06:24:05.471821+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921810",
+              "fetchedAt": "2026-11-10T09:07:30.300058+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928467",
+              "fetchedAt": "2026-11-06T06:38:07.673756+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911000",
+              "fetchedAt": "2026-11-03T17:00:26.339057+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 35.030996765775654,
+        "home": 33.785502350213115,
+        "homeMargin": -1.2454944155625398,
+        "total": 68.81649911598876,
+        "firstHalfPossessions": 32.89540241431924,
+        "awayEfficiency": 106.49207547169812,
+        "homeEfficiency": 102.70584905660377,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401911827",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "Western Carolina Catamounts",
+      "homeName": "Furman Paladins",
+      "awayId": "2717",
+      "homeId": "231",
+      "location": "Home",
+      "model": {
+        "away": 70.71709999999999,
+        "home": 74.6638,
+        "total": 145.3809,
+        "homeMargin": 3.946700000000007,
+        "possessions": 64.69999999999999,
+        "awayEfficiency": 109.30000000000001,
+        "homeEfficiency": 115.4,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "Western Carolina",
+        "home": "Furman"
+      },
+      "firstHalf": {
+        "away": 33.73569638782078,
+        "home": 35.451952624884015,
+        "total": 69.1876490127048,
+        "homeMargin": 1.7162562370632344,
+        "awayScoringShare": 0.4770514682844854,
+        "homeScoringShare": 0.47482116668163177,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.5059101654846335,
+          "allowingShare": 0.4573643410852713,
+          "firstScoredAverage": 42.8,
+          "firstAllowedAverage": 35.4,
+          "samples": [
+            {
+              "id": "401902279",
+              "date": "2026-11-18T00:00Z",
+              "firstScored": 27.0,
+              "secondScored": 37.0,
+              "firstAllowed": 41.0,
+              "secondAllowed": 48.0
+            },
+            {
+              "id": "401920705",
+              "date": "2026-11-15T00:00Z",
+              "firstScored": 38.0,
+              "secondScored": 30.0,
+              "firstAllowed": 30.0,
+              "secondAllowed": 45.0
+            },
+            {
+              "id": "401926206",
+              "date": "2026-11-11T23:00Z",
+              "firstScored": 75.0,
+              "secondScored": 61.0,
+              "firstAllowed": 27.0,
+              "secondAllowed": 41.0
+            },
+            {
+              "id": "401922291",
+              "date": "2026-11-07T22:30Z",
+              "firstScored": 44.0,
+              "secondScored": 39.0,
+              "firstAllowed": 40.0,
+              "secondAllowed": 35.0
+            },
+            {
+              "id": "401913099",
+              "date": "2026-11-03T00:00Z",
+              "firstScored": 30.0,
+              "secondScored": 42.0,
+              "firstAllowed": 39.0,
+              "secondAllowed": 41.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902279",
+              "fetchedAt": "2026-11-18T08:48:51.636956+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920705",
+              "fetchedAt": "2026-11-15T06:24:07.132132+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926206",
+              "fetchedAt": "2026-11-12T02:15:03.665703+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922291",
+              "fetchedAt": "2026-11-08T10:15:38.259533+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401913099",
+              "fetchedAt": "2026-11-03T17:00:22.831100+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 6,
+          "scoringShare": 0.4922779922779923,
+          "allowingShare": 0.44819277108433736,
+          "firstScoredAverage": 42.5,
+          "firstAllowedAverage": 31.0,
+          "samples": [
+            {
+              "id": "401922055",
+              "date": "2026-11-19T00:00Z",
+              "firstScored": 37.0,
+              "secondScored": 41.0,
+              "firstAllowed": 43.0,
+              "secondAllowed": 28.0
+            },
+            {
+              "id": "401920760",
+              "date": "2026-11-15T01:30Z",
+              "firstScored": 33.0,
+              "secondScored": 29.0,
+              "firstAllowed": 30.0,
+              "secondAllowed": 42.0
+            },
+            {
+              "id": "401921286",
+              "date": "2026-11-12T00:00Z",
+              "firstScored": 42.0,
+              "secondScored": 38.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 39.0
+            },
+            {
+              "id": "401926112",
+              "date": "2026-11-07T22:00Z",
+              "firstScored": 44.0,
+              "secondScored": 54.0,
+              "firstAllowed": 31.0,
+              "secondAllowed": 52.0
+            },
+            {
+              "id": "401926111",
+              "date": "2026-11-05T00:30Z",
+              "firstScored": 60.0,
+              "secondScored": 61.0,
+              "firstAllowed": 26.0,
+              "secondAllowed": 26.0
+            },
+            {
+              "id": "401921424",
+              "date": "2026-11-03T01:00Z",
+              "firstScored": 39.0,
+              "secondScored": 40.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 42.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922055",
+              "fetchedAt": "2026-11-19T02:32:29.840465+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920760",
+              "fetchedAt": "2026-11-15T06:24:04.325453+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921286",
+              "fetchedAt": "2026-11-12T02:14:59.343347+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926112",
+              "fetchedAt": "2026-11-08T10:15:37.561372+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926111",
+              "fetchedAt": "2026-11-05T17:22:45.702740+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921424",
+              "fetchedAt": "2026-11-03T17:00:24.143796+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 37.21442758269654,
+        "home": 39.36093199184857,
+        "homeMargin": 2.14650440915203,
+        "total": 76.5753595745451,
+        "firstHalfPossessions": 34.04702630186666,
+        "awayEfficiency": 109.30301886792452,
+        "homeEfficiency": 115.60754716981134,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
+      "id": "401911826",
+      "date": "2026-12-19T21:00Z",
+      "awayName": "UNC Greensboro Spartans",
+      "homeName": "East Tennessee State Buccaneers",
+      "awayId": "2430",
+      "homeId": "2193",
+      "location": "Home",
+      "model": {
+        "away": 66.45089999999999,
+        "home": 70.58479999999999,
+        "total": 137.03569999999996,
+        "homeMargin": 4.133899999999997,
+        "possessions": 61.69999999999999,
+        "awayEfficiency": 107.69999999999999,
+        "homeEfficiency": 114.4,
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "kenpom-additive-efficiency-v1"
+      },
+      "matchedTeams": {
+        "away": "UNC Greensboro",
+        "home": "East Tennessee St."
+      },
+      "firstHalf": {
+        "away": 30.97261960875768,
+        "home": 32.922674067672965,
+        "total": 63.89529367643064,
+        "homeMargin": 1.950054458915286,
+        "awayScoringShare": 0.4660978197249049,
+        "homeScoringShare": 0.466427248751473,
+        "modelVersion": "first-half-timing-v1",
+        "method": "Current full-game projection \u00d7 average of own observed 1H scoring share and opponent observed 1H allowing share",
+        "awayProfile": {
+          "season": 2027,
+          "games": 5,
+          "scoringShare": 0.472636815920398,
+          "allowingShare": 0.49859154929577465,
+          "firstScoredAverage": 38.0,
+          "firstAllowedAverage": 35.4,
+          "samples": [
+            {
+              "id": "401911393",
+              "date": "2026-11-19T01:00Z",
+              "firstScored": 43.0,
+              "secondScored": 35.0,
+              "firstAllowed": 36.0,
+              "secondAllowed": 36.0
+            },
+            {
+              "id": "401926182",
+              "date": "2026-11-12T00:00Z",
+              "firstScored": 46.0,
+              "secondScored": 45.0,
+              "firstAllowed": 48.0,
+              "secondAllowed": 36.0
+            },
+            {
+              "id": "401926181",
+              "date": "2026-11-10T00:00Z",
+              "firstScored": 32.0,
+              "secondScored": 40.0,
+              "firstAllowed": 33.0,
+              "secondAllowed": 49.0
+            },
+            {
+              "id": "401921140",
+              "date": "2026-11-07T00:00Z",
+              "firstScored": 22.0,
+              "secondScored": 43.0,
+              "firstAllowed": 39.0,
+              "secondAllowed": 35.0
+            },
+            {
+              "id": "401926180",
+              "date": "2026-11-04T00:00Z",
+              "firstScored": 47.0,
+              "secondScored": 49.0,
+              "firstAllowed": 21.0,
+              "secondAllowed": 22.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911393",
+              "fetchedAt": "2026-11-19T20:32:01.459601+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926182",
+              "fetchedAt": "2026-11-12T19:52:33.395917+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926181",
+              "fetchedAt": "2026-11-10T09:07:31.078305+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921140",
+              "fetchedAt": "2026-11-07T12:56:10.831684+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926180",
+              "fetchedAt": "2026-11-04T06:13:26.785570+00:00"
+            }
+          ],
+          "priorSeason": false
+        },
+        "homeProfile": {
+          "season": 2027,
+          "games": 4,
+          "scoringShare": 0.4342629482071713,
+          "allowingShare": 0.45955882352941174,
+          "firstScoredAverage": 27.25,
+          "firstAllowedAverage": 31.25,
+          "samples": [
+            {
+              "id": "401920857",
+              "date": "2026-11-18T00:00Z",
+              "firstScored": 17.0,
+              "secondScored": 38.0,
+              "firstAllowed": 28.0,
+              "secondAllowed": 39.0
+            },
+            {
+              "id": "401920740",
+              "date": "2026-11-12T00:00Z",
+              "firstScored": 25.0,
+              "secondScored": 43.0,
+              "firstAllowed": 25.0,
+              "secondAllowed": 28.0
+            },
+            {
+              "id": "401918956",
+              "date": "2026-11-07T00:00Z",
+              "firstScored": 36.0,
+              "secondScored": 27.0,
+              "firstAllowed": 35.0,
+              "secondAllowed": 42.0
+            },
+            {
+              "id": "401921731",
+              "date": "2026-11-03T03:00Z",
+              "firstScored": 31.0,
+              "secondScored": 34.0,
+              "firstAllowed": 37.0,
+              "secondAllowed": 38.0
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920857",
+              "fetchedAt": "2026-11-18T08:48:52.157170+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920740",
+              "fetchedAt": "2026-11-12T02:15:00.499805+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918956",
+              "fetchedAt": "2026-11-07T12:56:09.672487+00:00"
+            },
+            {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921731",
+              "fetchedAt": "2026-11-03T17:00:25.258524+00:00"
+            }
+          ],
+          "priorSeason": false
+        }
+      },
+      "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
+      "independentFirstHalf": {
+        "modelVersion": "independent-1h-efficiency-v1",
+        "away": 35.83321868647807,
+        "home": 38.079116792894965,
+        "homeMargin": 2.2458981064168952,
+        "total": 73.91233547937304,
+        "firstHalfPossessions": 33.29816060985952,
+        "awayEfficiency": 107.61320754716981,
+        "homeEfficiency": 114.35801886792453,
+        "ratingsAt": "2026-12-15T11:57:25.452559+00:00",
+        "tipoffAt": "2026-12-19T21:00Z",
+        "assumptions": {
+          "nationalEfficiency": 106.0,
+          "tempoMethod": "geometric",
+          "firstHalfPaceFactor": 0.5,
+          "homeAdvantageFullGame": 0.0,
+          "neutral": false,
+          "earlyPaceCorrectionCalibrated": false,
+          "uncertaintyCalibrated": false
+        },
+        "firstTenMinutes": null,
+        "coverProbability": null,
+        "status": "BASELINE_UNCALIBRATED"
+      },
+      "independentFirstHalfStatus": "Uncalibrated independent efficiency baseline.",
+      "usingFrozenPregame": true,
+      "frozenConfig": {
+        "season": 2027,
+        "nationalEfficiency": 106.0,
+        "nationalTempo": 71.5,
+        "baselineAsOf": "2026-11-01",
+        "baselineSource": "User-provided KenPom beginning-of-season screenshots",
+        "homeAdvantagePoints": 0.0,
+        "modelVersion": "additive-matchup-v1"
+      }
+    },
+    {
       "id": "401924862",
       "date": "2026-12-19T21:30Z",
       "awayName": "Quinnipiac Bobcats",
@@ -10146,12 +10146,12 @@
       "location": "Home",
       "model": {
         "away": 57.79959999999999,
-        "home": 81.33589999999998,
-        "total": 139.13549999999998,
-        "homeMargin": 23.53629999999999,
+        "home": 81.2728,
+        "total": 139.0724,
+        "homeMargin": 23.473200000000013,
         "possessions": 63.099999999999994,
         "awayEfficiency": 91.6,
-        "homeEfficiency": 128.89999999999998,
+        "homeEfficiency": 128.8,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -10161,9 +10161,9 @@
       },
       "firstHalf": {
         "away": 24.874439670275958,
-        "home": 40.74208943242585,
-        "total": 65.6165291027018,
-        "homeMargin": 15.867649762149892,
+        "home": 40.710481915410796,
+        "total": 65.58492158568676,
+        "homeMargin": 15.836042245134838,
         "awayScoringShare": 0.4303566057598316,
         "homeScoringShare": 0.5009115216334468,
         "modelVersion": "first-half-timing-v1",
@@ -10319,13 +10319,13 @@
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
         "away": 30.97496168284697,
-        "home": 43.7219629597978,
-        "homeMargin": 12.74700127695083,
-        "total": 74.69692464264477,
+        "home": 43.68320235433699,
+        "homeMargin": 12.708240671490021,
+        "total": 74.65816403718397,
         "firstHalfPossessions": 33.64966567441644,
         "awayEfficiency": 92.05132075471697,
-        "homeEfficiency": 129.93283018867925,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "homeEfficiency": 129.81764150943397,
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -10507,7 +10507,7 @@
         "firstHalfPossessions": 34.36728095150968,
         "awayEfficiency": 91.73962264150943,
         "homeEfficiency": 122.80301886792454,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -10689,7 +10689,7 @@
         "firstHalfPossessions": 32.84452009087665,
         "awayEfficiency": 114.32452830188679,
         "homeEfficiency": 100.50999999999999,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -10716,12 +10716,12 @@
       "location": "Home",
       "model": {
         "away": 78.00219999999999,
-        "home": 76.57620000000001,
-        "total": 154.5784,
-        "homeMargin": -1.4259999999999735,
+        "home": 76.50490000000002,
+        "total": 154.5071,
+        "homeMargin": -1.4972999999999672,
         "possessions": 71.30000000000001,
         "awayEfficiency": 109.39999999999998,
-        "homeEfficiency": 107.4,
+        "homeEfficiency": 107.30000000000001,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -10731,9 +10731,9 @@
       },
       "firstHalf": {
         "away": 37.43097285183957,
-        "home": 35.478725000000004,
-        "total": 72.90969785183958,
-        "homeMargin": -1.9522478518395658,
+        "home": 35.44569080540038,
+        "total": 72.87666365723996,
+        "homeMargin": -1.9852820464391883,
         "awayScoringShare": 0.4798707325157441,
         "homeScoringShare": 0.4633126872318031,
         "modelVersion": "first-half-timing-v1",
@@ -10877,13 +10877,13 @@
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
         "away": 39.03705328776486,
-        "home": 38.281562339561226,
-        "homeMargin": -0.7554909482036365,
-        "total": 77.3186156273261,
+        "home": 38.24672925281002,
+        "homeMargin": -0.7903240349548426,
+        "total": 77.28378254057489,
         "firstHalfPossessions": 35.67446565822675,
         "awayEfficiency": 109.42575471698112,
-        "homeEfficiency": 107.30801886792455,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "homeEfficiency": 107.21037735849056,
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -11065,7 +11065,7 @@
         "firstHalfPossessions": 34.74481975777109,
         "awayEfficiency": 109.04971698113208,
         "homeEfficiency": 118.52415094339624,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -11092,12 +11092,12 @@
       "location": "Home",
       "model": {
         "away": 66.6468,
-        "home": 69.03359999999999,
-        "total": 135.6804,
-        "homeMargin": 2.386799999999994,
+        "home": 69.09479999999999,
+        "total": 135.7416,
+        "homeMargin": 2.4479999999999933,
         "possessions": 61.19999999999999,
         "awayEfficiency": 108.9,
-        "homeEfficiency": 112.80000000000001,
+        "homeEfficiency": 112.9,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -11107,9 +11107,9 @@
       },
       "firstHalf": {
         "away": 33.08938659386503,
-        "home": 30.645642668741488,
-        "total": 63.73502926260652,
-        "homeMargin": -2.4437439251235418,
+        "home": 30.672810791674767,
+        "total": 63.76219738553979,
+        "homeMargin": -2.4165758021902626,
         "awayScoringShare": 0.49648875255623726,
         "homeScoringShare": 0.44392357734120036,
         "modelVersion": "first-half-timing-v1",
@@ -11289,13 +11289,13 @@
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
         "away": 36.050643765585335,
-        "home": 37.28697430659833,
-        "homeMargin": 1.2363305410129968,
-        "total": 73.33761807218366,
+        "home": 37.323494359787944,
+        "homeMargin": 1.272850594202609,
+        "total": 73.37413812537328,
         "firstHalfPossessions": 33.171599298194835,
         "awayEfficiency": 108.67924528301887,
-        "homeEfficiency": 112.40632075471697,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "homeEfficiency": 112.51641509433962,
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -11489,7 +11489,7 @@
         "firstHalfPossessions": 34.86775014250274,
         "awayEfficiency": 98.91084905660377,
         "homeEfficiency": 109.15216981132075,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -11695,7 +11695,7 @@
         "firstHalfPossessions": 34.424264698029496,
         "awayEfficiency": 118.45132075471699,
         "homeEfficiency": 113.59698113207548,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -11722,12 +11722,12 @@
       "location": "Home",
       "model": {
         "away": 72.23040000000002,
-        "home": 77.4288,
-        "total": 149.6592,
-        "homeMargin": 5.198399999999978,
+        "home": 77.36040000000001,
+        "total": 149.59080000000003,
+        "homeMargin": 5.1299999999999955,
         "possessions": 68.4,
         "awayEfficiency": 105.60000000000002,
-        "homeEfficiency": 113.19999999999999,
+        "homeEfficiency": 113.10000000000002,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -11737,9 +11737,9 @@
       },
       "firstHalf": {
         "away": 35.085030016406,
-        "home": 39.9540236453202,
-        "total": 75.0390536617262,
-        "homeMargin": 4.868993628914197,
+        "home": 39.91872857142858,
+        "total": 75.00375858783458,
+        "homeMargin": 4.833698555022579,
         "awayScoringShare": 0.4857377228480805,
         "homeScoringShare": 0.5160098522167488,
         "modelVersion": "first-half-timing-v1",
@@ -11871,13 +11871,13 @@
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
         "away": 36.80456609039468,
-        "home": 39.61853060561195,
-        "homeMargin": 2.813964515217272,
-        "total": 76.42309669600664,
+        "home": 39.58251375960686,
+        "homeMargin": 2.777947669212182,
+        "total": 76.38707985000154,
         "firstHalfPossessions": 34.96140729432956,
         "awayEfficiency": 105.27198113207548,
-        "homeEfficiency": 113.32075471698113,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "homeEfficiency": 113.21773584905662,
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -12083,7 +12083,7 @@
         "firstHalfPossessions": 33.15049019245417,
         "awayEfficiency": 105.78915094339622,
         "homeEfficiency": 106.19405660377359,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T21:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -12265,7 +12265,7 @@
         "firstHalfPossessions": 34.645634645651974,
         "awayEfficiency": 105.43245283018868,
         "homeEfficiency": 106.06641509433963,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -12471,7 +12471,7 @@
         "firstHalfPossessions": 34.249416053416155,
         "awayEfficiency": 102.59622641509434,
         "homeEfficiency": 105.25792452830188,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -12689,7 +12689,7 @@
         "firstHalfPossessions": 35.04568447041661,
         "awayEfficiency": 109.01924528301888,
         "homeEfficiency": 115.23320754716983,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -12883,7 +12883,7 @@
         "firstHalfPossessions": 34.59869939752071,
         "awayEfficiency": 83.82566037735849,
         "homeEfficiency": 126.48962264150943,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -13089,7 +13089,7 @@
         "firstHalfPossessions": 34.0716891274853,
         "awayEfficiency": 115.27047169811321,
         "homeEfficiency": 120.5393396226415,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -13283,7 +13283,7 @@
         "firstHalfPossessions": 33.493693436227666,
         "awayEfficiency": 112.38830188679246,
         "homeEfficiency": 104.77613207547171,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -13501,7 +13501,7 @@
         "firstHalfPossessions": 31.424194500416395,
         "awayEfficiency": 116.05452830188678,
         "homeEfficiency": 107.50528301886791,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -13695,7 +13695,7 @@
         "firstHalfPossessions": 32.65202903343068,
         "awayEfficiency": 106.35584905660377,
         "homeEfficiency": 112.78358490566039,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T22:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -13913,7 +13913,7 @@
         "firstHalfPossessions": 36.58766868768765,
         "awayEfficiency": 106.96301886792455,
         "homeEfficiency": 111.6643396226415,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -14107,7 +14107,7 @@
         "firstHalfPossessions": 33.49817159189438,
         "awayEfficiency": 107.87924528301886,
         "homeEfficiency": 109.01575471698114,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -14133,13 +14133,13 @@
       "homeId": "45",
       "location": "Neutral",
       "model": {
-        "away": 63.80000000000001,
-        "home": 69.6696,
+        "away": 63.7362,
+        "home": 69.73340000000002,
         "total": 133.4696,
-        "homeMargin": 5.869599999999991,
+        "homeMargin": 5.997200000000021,
         "possessions": 63.80000000000001,
-        "awayEfficiency": 100.0,
-        "homeEfficiency": 109.19999999999999,
+        "awayEfficiency": 99.89999999999998,
+        "homeEfficiency": 109.30000000000001,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
       },
@@ -14148,10 +14148,10 @@
         "home": "George Washington"
       },
       "firstHalf": {
-        "away": 31.856060606060613,
-        "home": 32.45434550724638,
-        "total": 64.310406113307,
-        "homeMargin": 0.5982849011857674,
+        "away": 31.824204545454545,
+        "home": 32.48406560386474,
+        "total": 64.30827014931928,
+        "homeMargin": 0.6598610584101969,
         "awayScoringShare": 0.49931129476584024,
         "homeScoringShare": 0.4658322353974528,
         "modelVersion": "first-half-timing-v1",
@@ -14306,14 +14306,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 33.8433454283189,
-        "home": 36.82770063160743,
-        "homeMargin": 2.98435520328853,
-        "total": 70.67104605992633,
+        "away": 33.810866210057554,
+        "home": 36.863912726623745,
+        "homeMargin": 3.053046516566191,
+        "total": 70.67477893668129,
         "firstHalfPossessions": 33.819225301594365,
-        "awayEfficiency": 100.07132075471698,
-        "homeEfficiency": 108.89575471698114,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "awayEfficiency": 99.97528301886791,
+        "homeEfficiency": 109.00283018867924,
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -14339,12 +14339,12 @@
       "homeId": "2335",
       "location": "Home",
       "model": {
-        "away": 68.1063,
+        "away": 68.04640000000002,
         "home": 66.24940000000001,
-        "total": 134.3557,
-        "homeMargin": -1.856899999999996,
+        "total": 134.29580000000004,
+        "homeMargin": -1.7970000000000113,
         "possessions": 59.900000000000006,
-        "awayEfficiency": 113.69999999999999,
+        "awayEfficiency": 113.60000000000002,
         "homeEfficiency": 110.6,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
@@ -14354,10 +14354,10 @@
         "home": "Liberty"
       },
       "firstHalf": {
-        "away": 31.36253074074074,
+        "away": 31.334947160493837,
         "home": 33.21481955521109,
-        "total": 64.57735029595183,
-        "homeMargin": 1.8522888144703522,
+        "total": 64.54976671570493,
+        "homeMargin": 1.8798723947172569,
         "awayScoringShare": 0.4604938271604938,
         "homeScoringShare": 0.5013603074927635,
         "modelVersion": "first-half-timing-v1",
@@ -14500,14 +14500,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 37.38883831401624,
+        "away": 37.35500226124338,
         "home": 36.29768758288396,
-        "homeMargin": -1.0911507311322808,
-        "total": 73.6865258969002,
+        "homeMargin": -1.0573146783594183,
+        "total": 73.65268984412734,
         "firstHalfPossessions": 32.84452009087665,
-        "awayEfficiency": 113.83584905660378,
+        "awayEfficiency": 113.73283018867924,
         "homeEfficiency": 110.51367924528302,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -14713,7 +14713,7 @@
         "firstHalfPossessions": 34.71267779932859,
         "awayEfficiency": 107.92264150943397,
         "homeEfficiency": 118.50990566037737,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -14919,7 +14919,7 @@
         "firstHalfPossessions": 34.78225122098913,
         "awayEfficiency": 99.26933962264152,
         "homeEfficiency": 107.09547169811322,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-19T23:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15101,7 +15101,7 @@
         "firstHalfPossessions": 33.792750701888714,
         "awayEfficiency": 105.15396226415093,
         "homeEfficiency": 115.99047169811321,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15127,11 +15127,11 @@
       "homeId": "254",
       "location": "Home",
       "model": {
-        "away": 72.2361,
-        "home": 69.10119999999998,
-        "total": 141.33729999999997,
-        "homeMargin": -3.134900000000016,
-        "possessions": 66.69999999999999,
+        "away": 72.12780000000004,
+        "home": 68.99760000000002,
+        "total": 141.12540000000007,
+        "homeMargin": -3.1302000000000163,
+        "possessions": 66.60000000000002,
         "awayEfficiency": 108.30000000000001,
         "homeEfficiency": 103.6,
         "homeAdvantagePoints": 0.0,
@@ -15142,10 +15142,10 @@
         "home": "Utah"
       },
       "firstHalf": {
-        "away": 34.71861271333885,
-        "home": 28.599954927699287,
-        "total": 63.318567641038136,
-        "homeMargin": -6.118657785639563,
+        "away": 34.66656082021543,
+        "home": 28.55707643455433,
+        "total": 63.223637254769756,
+        "homeMargin": -6.109484385661101,
         "awayScoringShare": 0.48062689864678265,
         "homeScoringShare": 0.4138850689669542,
         "modelVersion": "first-half-timing-v1",
@@ -15288,14 +15288,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 37.40232135150776,
-        "home": 35.778700147652714,
-        "homeMargin": -1.6236212038550448,
-        "total": 73.18102149916047,
-        "firstHalfPossessions": 34.534041176786715,
+        "away": 37.37439874862247,
+        "home": 35.75198965483101,
+        "homeMargin": -1.622409093791461,
+        "total": 73.12638840345348,
+        "firstHalfPossessions": 34.50825988078797,
         "awayEfficiency": 108.30566037735849,
         "homeEfficiency": 103.60415094339622,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T00:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15520,7 +15520,7 @@
         "firstHalfPossessions": 33.646990950157786,
         "awayEfficiency": 103.98396226415093,
         "homeEfficiency": 110.3433962264151,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T00:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15714,7 +15714,7 @@
         "firstHalfPossessions": 34.31114979128505,
         "awayEfficiency": 104.64622641509433,
         "homeEfficiency": 108.81367924528301,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15920,7 +15920,7 @@
         "firstHalfPossessions": 34.221703639649505,
         "awayEfficiency": 112.58490566037736,
         "homeEfficiency": 104.30622641509434,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -15946,12 +15946,12 @@
       "homeId": "2501",
       "location": "Home",
       "model": {
-        "away": 75.55250000000001,
+        "away": 75.61680000000003,
         "home": 65.3931,
-        "total": 140.9456,
-        "homeMargin": -10.159400000000005,
+        "total": 141.00990000000002,
+        "homeMargin": -10.223700000000022,
         "possessions": 64.30000000000001,
-        "awayEfficiency": 117.5,
+        "awayEfficiency": 117.60000000000002,
         "homeEfficiency": 101.69999999999999,
         "homeAdvantagePoints": 0.0,
         "modelVersion": "kenpom-additive-efficiency-v1"
@@ -15961,10 +15961,10 @@
         "home": "Portland"
       },
       "firstHalf": {
-        "away": 35.358071734054796,
+        "away": 35.38816370999868,
         "home": 31.20050140760707,
-        "total": 66.55857314166187,
-        "homeMargin": -4.1575703264477255,
+        "total": 66.58866511760576,
+        "homeMargin": -4.187662302391608,
         "awayScoringShare": 0.4679934050369583,
         "homeScoringShare": 0.4771222255498985,
         "modelVersion": "first-half-timing-v1",
@@ -16131,14 +16131,14 @@
       "firstHalfStatus": "Ready from actual half scores; prior-season timing profiles are labeled.",
       "independentFirstHalf": {
         "modelVersion": "independent-1h-efficiency-v1",
-        "away": 39.93803749307835,
+        "away": 39.9728267243441,
         "home": 34.51623021450866,
-        "homeMargin": -5.421807278569688,
-        "total": 74.45426770758701,
+        "homeMargin": -5.4565965098354425,
+        "total": 74.48905693885277,
         "firstHalfPossessions": 33.925101326304095,
-        "awayEfficiency": 117.72415094339622,
+        "awayEfficiency": 117.82669811320756,
         "homeEfficiency": 101.74245283018868,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T01:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -16320,7 +16320,7 @@
         "firstHalfPossessions": 34.42353845844439,
         "awayEfficiency": 99.54877358490566,
         "homeEfficiency": 108.01924528301886,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T01:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -16502,7 +16502,7 @@
         "firstHalfPossessions": 34.36837208830235,
         "awayEfficiency": 120.83849056603773,
         "homeEfficiency": 101.22216981132075,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T01:30Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -16708,7 +16708,7 @@
         "firstHalfPossessions": 33.26815293941039,
         "awayEfficiency": 102.5977358490566,
         "homeEfficiency": 115.15169811320756,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -16902,7 +16902,7 @@
         "firstHalfPossessions": 34.912748387945626,
         "awayEfficiency": 104.05641509433964,
         "homeEfficiency": 107.19396226415094,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T02:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -17096,7 +17096,7 @@
         "firstHalfPossessions": 35.04568447041661,
         "awayEfficiency": 115.69386792452829,
         "homeEfficiency": 111.4961320754717,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T03:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
@@ -17285,7 +17285,7 @@
         "firstHalfPossessions": 33.9749908020591,
         "awayEfficiency": 116.49056603773585,
         "homeEfficiency": 104.15349056603775,
-        "ratingsAt": "2026-12-19T21:09:51.107134+00:00",
+        "ratingsAt": "2026-12-19T21:15:03.840381+00:00",
         "tipoffAt": "2026-12-20T03:00Z",
         "assumptions": {
           "nationalEfficiency": 106.0,
