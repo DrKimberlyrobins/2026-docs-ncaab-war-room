@@ -2,26 +2,26 @@
   "version": 1,
   "summary": {
     "half": {
-      "games": 2125,
+      "games": 2126,
       "mae": {
-        "away": 5.743,
-        "home": 6.224,
-        "total": 8.661,
-        "homeMargin": 8.238
+        "away": 5.74,
+        "home": 6.225,
+        "total": 8.662,
+        "homeMargin": 8.239
       },
-      "projectedWinnerCorrect": 1430,
-      "winnerEligibleGames": 2047
+      "projectedWinnerCorrect": 1431,
+      "winnerEligibleGames": 2048
     },
     "full": {
-      "games": 2128,
+      "games": 2129,
       "mae": {
         "away": 8.27,
         "home": 9.112,
-        "total": 13.858,
-        "homeMargin": 10.178
+        "total": 13.859,
+        "homeMargin": 10.173
       },
-      "projectedWinnerCorrect": 1610,
-      "winnerEligibleGames": 2124
+      "projectedWinnerCorrect": 1611,
+      "winnerEligibleGames": 2125
     }
   },
   "dates": {
@@ -337437,23 +337437,149 @@
     },
     "2026-12-23": {
       "receipts": 9,
-      "finals": 0,
+      "finals": 1,
       "excludedReceipts": 0,
-      "forecastErrors": {},
+      "forecastErrors": {
+        "401920874": {
+          "resultFetchedAt": "2026-12-23T20:35:52.623079+00:00",
+          "half": {
+            "away": 0.345,
+            "home": 10.065,
+            "total": 10.41,
+            "homeMargin": 9.72
+          },
+          "full": {
+            "away": 8.868,
+            "home": 8.666,
+            "total": 17.534,
+            "homeMargin": -0.202
+          }
+        }
+      },
       "scheduleChecks": {},
       "scores": {
         "half": {
-          "games": 0,
-          "mae": {},
-          "projectedWinnerCorrect": 0,
-          "winnerEligibleGames": 0
+          "games": 1,
+          "mae": {
+            "away": 0.345,
+            "home": 10.065,
+            "total": 10.41,
+            "homeMargin": 9.72
+          },
+          "projectedWinnerCorrect": 1,
+          "winnerEligibleGames": 1
         },
         "full": {
-          "games": 0,
-          "mae": {},
-          "projectedWinnerCorrect": 0,
-          "winnerEligibleGames": 0
+          "games": 1,
+          "mae": {
+            "away": 8.868,
+            "home": 8.666,
+            "total": 17.534,
+            "homeMargin": 0.202
+          },
+          "projectedWinnerCorrect": 1,
+          "winnerEligibleGames": 1
         }
+      },
+      "marketResults": {
+        "401920874": [
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 131.5,
+            "price": -112,
+            "outcomeId": "4467369247",
+            "offerId": "2733411090",
+            "teamId": null,
+            "side": "under",
+            "pointDifference": 9.03370000000001,
+            "breakEven": 0.5283018867924528,
+            "probability": 0.6475132786093675,
+            "expectedValue": 0.22565013451058832,
+            "qualified": true,
+            "quoteFetchedAt": "2026-12-22T23:29:15.422415+00:00",
+            "score": {
+              "away": 60.13239999999999,
+              "home": 62.33389999999999
+            },
+            "sampleSize": 2071,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-12-22T23:29:37.337783+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": -2.5,
+            "price": -115,
+            "outcomeId": "4467372484",
+            "offerId": "2733405432",
+            "teamId": "2681",
+            "side": null,
+            "pointDifference": -0.2984999999999971,
+            "breakEven": 0.5348837209302325,
+            "probability": 0.6069531627233221,
+            "expectedValue": 0.13473852161316754,
+            "qualified": true,
+            "quoteFetchedAt": "2026-12-22T23:29:15.422415+00:00",
+            "score": {
+              "away": 60.13239999999999,
+              "home": 62.33389999999999
+            },
+            "sampleSize": 2071,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-12-22T23:29:37.337783+00:00",
+            "result": "LOSS"
+          },
+          {
+            "period": "full",
+            "kind": "spread",
+            "line": 2.5,
+            "price": -105,
+            "outcomeId": "4467372485",
+            "offerId": "2733405432",
+            "teamId": "2885",
+            "side": null,
+            "pointDifference": 0.2984999999999971,
+            "breakEven": 0.5121951219512195,
+            "probability": 0.39304683727667794,
+            "expectedValue": -0.23262284150743834,
+            "qualified": false,
+            "quoteFetchedAt": "2026-12-22T23:29:15.422415+00:00",
+            "score": {
+              "away": 60.13239999999999,
+              "home": 62.33389999999999
+            },
+            "sampleSize": 2071,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-12-22T23:29:37.337783+00:00",
+            "result": "WIN"
+          },
+          {
+            "period": "full",
+            "kind": "total",
+            "line": 131.5,
+            "price": -109,
+            "outcomeId": "4467369246",
+            "offerId": "2733411090",
+            "teamId": null,
+            "side": "over",
+            "pointDifference": -9.03370000000001,
+            "breakEven": 0.5215311004784688,
+            "probability": 0.35248672139063253,
+            "expectedValue": -0.3241309654069522,
+            "qualified": false,
+            "quoteFetchedAt": "2026-12-22T23:29:15.422415+00:00",
+            "score": {
+              "away": 60.13239999999999,
+              "home": 62.33389999999999
+            },
+            "sampleSize": 2071,
+            "pushProbability": 0.0,
+            "evaluatedAt": "2026-12-22T23:29:37.337783+00:00",
+            "result": "WIN"
+          }
+        ]
       }
     },
     "2026-11-30": {
@@ -345438,6 +345564,16 @@
       "LOSS": 2,
       "PUSH": 0,
       "brier": 0.2683801976411992
+    },
+    "2026-12-23": {
+      "quotedGames": 1,
+      "marketOutcomes": 4,
+      "estimates": 4,
+      "netUnits": -1.0,
+      "WIN": 0,
+      "LOSS": 1,
+      "PUSH": 0,
+      "brier": 0.3938327938576479
     }
   }
 }
