@@ -1,62 +1,548 @@
 {
   "date": "2027-01-01",
-  "fetchedAt": "2026-12-31T18:05:52.768005+00:00",
+  "fetchedAt": "2026-12-31T23:51:17.335425+00:00",
   "source": "Kambi",
   "offering": "pivusmsrl-bil",
   "market": "US-MS",
   "discoveryUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/listView/basketball/ncaab/all/all/matches.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&useCombined=true&useCombinedLive=true",
   "games": {
     "401924865": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1028846254",
+      "name": "Saint Peter's @ Quinnipiac",
+      "start": "2027-01-01T19:00:00Z",
+      "awayId": "2612",
+      "homeId": "2514",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:20.587256+00:00",
+      "periods": {
+        "full": {
+          "spread": {
+            "id": "2736410743",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477322405",
+                "price": -132,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "teamId": "2514",
+                "line": -2.5
+              },
+              {
+                "id": "4477322406",
+                "price": 108,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "teamId": "2612",
+                "line": 2.5
+              }
+            ],
+            "main": true
+          },
+          "total": {
+            "id": "2736419354",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477328012",
+                "price": -114,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "side": "over",
+                "line": 131.5
+              },
+              {
+                "id": "4477328013",
+                "price": -107,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "side": "under",
+                "line": 131.5
+              }
+            ],
+            "main": true
+          },
+          "moneyline": {
+            "id": "2736419355",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477328014",
+                "price": -180,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "teamId": "2514"
+              },
+              {
+                "id": "4477328015",
+                "price": 145,
+                "changedAt": "2026-12-31T22:20:30Z",
+                "teamId": "2612"
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028846254.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     },
     "401924849": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1028846344",
+      "name": "Niagara @ Sacred Heart",
+      "start": "2027-01-01T19:00:00Z",
+      "awayId": "315",
+      "homeId": "2529",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:20.218888+00:00",
+      "periods": {
+        "full": {
+          "moneyline": {
+            "id": "2736392399",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477312331",
+                "price": -235,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "teamId": "2529"
+              },
+              {
+                "id": "4477312332",
+                "price": 185,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "teamId": "315"
+              }
+            ],
+            "main": true
+          },
+          "spread": {
+            "id": "2736395345",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477283382",
+                "price": -122,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "teamId": "2529",
+                "line": -4.5
+              },
+              {
+                "id": "4477283383",
+                "price": 100,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "teamId": "315",
+                "line": 4.5
+              }
+            ],
+            "main": true
+          },
+          "total": {
+            "id": "2736395346",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477283384",
+                "price": -114,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "side": "over",
+                "line": 152.5
+              },
+              {
+                "id": "4477283385",
+                "price": -107,
+                "changedAt": "2026-12-31T21:43:17Z",
+                "side": "under",
+                "line": 152.5
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028846344.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     },
     "401924783": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401924034": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401924032": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401920284": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1028846143",
+      "name": "Canisius @ Marist",
+      "start": "2027-01-01T19:00:00Z",
+      "awayId": "2099",
+      "homeId": "2368",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:20.405556+00:00",
+      "periods": {
+        "full": {
+          "moneyline": {
+            "id": "2736395754",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477339520",
+                "price": -770,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "teamId": "2368"
+              },
+              {
+                "id": "4477339521",
+                "price": 510,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "teamId": "2099"
+              }
+            ],
+            "main": true
+          },
+          "total": {
+            "id": "2736395755",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477339522",
+                "price": -112,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "side": "over",
+                "line": 131.5
+              },
+              {
+                "id": "4477339523",
+                "price": -109,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "side": "under",
+                "line": 131.5
+              }
+            ],
+            "main": true
+          },
+          "spread": {
+            "id": "2736450222",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477313731",
+                "price": -117,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "teamId": "2368",
+                "line": -10.5
+              },
+              {
+                "id": "4477313732",
+                "price": -104,
+                "changedAt": "2026-12-31T22:22:43Z",
+                "teamId": "2099",
+                "line": 10.5
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028846143.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     },
     "401921197": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1028846394",
+      "name": "Iona @ Siena",
+      "start": "2027-01-01T20:00:00Z",
+      "awayId": "314",
+      "homeId": "2561",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:20.771332+00:00",
+      "periods": {
+        "full": {
+          "total": {
+            "id": "2736407592",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477307948",
+                "price": -109,
+                "changedAt": "2026-12-31T22:31:25Z",
+                "side": "over",
+                "line": 162.5
+              },
+              {
+                "id": "4477307949",
+                "price": -112,
+                "changedAt": "2026-12-31T22:31:25Z",
+                "side": "under",
+                "line": 162.5
+              }
+            ],
+            "main": true
+          },
+          "spread": {
+            "id": "2736450258",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477313889",
+                "price": -120,
+                "changedAt": "2026-12-31T22:31:25Z",
+                "teamId": "2561",
+                "line": -6.5
+              },
+              {
+                "id": "4477313890",
+                "price": -103,
+                "changedAt": "2026-12-31T22:31:25Z",
+                "teamId": "314",
+                "line": 6.5
+              }
+            ],
+            "main": true
+          },
+          "moneyline": {
+            "id": "2736453122",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477339697",
+                "price": -335,
+                "changedAt": "2026-12-31T22:31:27Z",
+                "teamId": "2561"
+              },
+              {
+                "id": "4477339698",
+                "price": 255,
+                "changedAt": "2026-12-31T22:31:27Z",
+                "teamId": "314"
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028846394.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     },
     "401929294": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401924033": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401922526": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1029175152",
+      "name": "Drake @ Murray State",
+      "start": "2027-01-01T21:00:00Z",
+      "awayId": "2181",
+      "homeId": "93",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:20.955928+00:00",
+      "periods": {
+        "full": {
+          "spread": {
+            "id": "2736416276",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477354264",
+                "price": -136,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "teamId": "93",
+                "line": -13.5
+              },
+              {
+                "id": "4477354265",
+                "price": 112,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "teamId": "2181",
+                "line": 13.5
+              }
+            ],
+            "main": true
+          },
+          "moneyline": {
+            "id": "2736439335",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477348672",
+                "price": -1667,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "teamId": "93"
+              },
+              {
+                "id": "4477348673",
+                "price": 800,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "teamId": "2181"
+              }
+            ],
+            "main": true
+          },
+          "total": {
+            "id": "2736447434",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477319656",
+                "price": -121,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "side": "over",
+                "line": 151.5
+              },
+              {
+                "id": "4477319657",
+                "price": 100,
+                "changedAt": "2026-12-31T22:34:42Z",
+                "side": "under",
+                "line": 151.5
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1029175152.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     },
     "401924031": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401922527": {
       "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "fetchedAt": "2026-12-31T23:51:17.335425+00:00"
     },
     "401924768": {
-      "error": "NO EXACT KAMBI EVENT MATCH",
-      "fetchedAt": "2026-12-31T18:05:52.768005+00:00"
+      "eventId": "1028846278",
+      "name": "Fairfield @ Rider",
+      "start": "2027-01-02T00:00:00Z",
+      "awayId": "2217",
+      "homeId": "2520",
+      "state": "NOT_STARTED",
+      "fetchedAt": "2026-12-31T23:51:21.138388+00:00",
+      "periods": {
+        "full": {
+          "moneyline": {
+            "id": "2736433162",
+            "criterionId": "1001159732",
+            "label": "Moneyline",
+            "period": "full",
+            "kind": "moneyline",
+            "outcomes": [
+              {
+                "id": "4477365983",
+                "price": 320,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "teamId": "2520"
+              },
+              {
+                "id": "4477365986",
+                "price": -420,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "teamId": "2217"
+              }
+            ],
+            "main": true
+          },
+          "spread": {
+            "id": "2736433163",
+            "criterionId": "1001159512",
+            "label": "Point Spread",
+            "period": "full",
+            "kind": "spread",
+            "outcomes": [
+              {
+                "id": "4477365987",
+                "price": -108,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "teamId": "2520",
+                "line": 7.5
+              },
+              {
+                "id": "4477365988",
+                "price": -113,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "teamId": "2217",
+                "line": -7.5
+              }
+            ],
+            "main": true
+          },
+          "total": {
+            "id": "2736433164",
+            "criterionId": "1001159509",
+            "label": "Total Points - Including Overtime",
+            "period": "full",
+            "kind": "total",
+            "outcomes": [
+              {
+                "id": "4477365989",
+                "price": -110,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "side": "over",
+                "line": 140.5
+              },
+              {
+                "id": "4477365990",
+                "price": -110,
+                "changedAt": "2026-12-31T22:47:24Z",
+                "side": "under",
+                "line": 140.5
+              }
+            ],
+            "main": true
+          }
+        },
+        "half": {}
+      },
+      "sourceUrl": "https://eu.offering-api.kambicdn.com/offering/v2018/pivusmsrl-bil/betoffer/event/1028846278.json?lang=en_US&market=US-MS&client_id=200&channel_id=7&includeParticipants=true"
     }
   }
 }
